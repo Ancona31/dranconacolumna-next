@@ -48,7 +48,7 @@ const SPINE_ES: SpineContent = {
     cards: [
       {
         title: "Microdiscectomía endoscópica",
-        text: "Extracción de la hernia de disco a través de un endoscopio, con incisión menor a un centímetro. En la mayoría de los casos, alta el mismo día o en 24 horas.",
+        text: "Extracción de la hernia de disco a través de un endoscopio, con incisión menor a un centímetro.",
       },
       {
         title: "Instrumentación percutánea",
@@ -68,11 +68,11 @@ const SPINE_ES: SpineContent = {
   },
   recovery: {
     h2: "Cómo es la recuperación",
-    text: "Depende del procedimiento, pero en cirugía de mínima invasión la mayoría de mis pacientes camina el mismo día, se va a casa en 24 a 48 horas y retoma actividades ligeras en dos a cuatro semanas. Te entrego un plan de recuperación claro y revisiones programadas — y mi WhatsApp para el camino.",
+    text: "Depende del procedimiento. Buscamos que vuelvas a tu vida lo antes posible; los tiempos de tu caso los platicamos en consulta. Te entrego un plan de recuperación claro y revisiones programadas, y por WhatsApp estamos atentos para atenderte.",
   },
   cta: {
     h2: "¿Te dijeron que necesitas cirugía de columna?",
-    sub: "Una segunda opinión a tiempo vale mucho. Evalúa tu caso gratis o escríbeme.",
+    sub: "Una segunda opinión a tiempo vale mucho. Evalúa tu caso gratis o escríbenos.",
     evaluationCta: "Hacer mi evaluación",
     whatsappCta: "Escribir por WhatsApp",
   },
@@ -103,7 +103,7 @@ const SPINE_EN: SpineContent = {
     cards: [
       {
         title: "Endoscopic microdiscectomy",
-        text: "Removal of the herniated disc through an endoscope, with an incision under one centimeter. Most patients go home the same day or within 24 hours.",
+        text: "Removal of the herniated disc through an endoscope, with an incision under one centimeter.",
       },
       {
         title: "Percutaneous instrumentation",
@@ -123,13 +123,13 @@ const SPINE_EN: SpineContent = {
   },
   recovery: {
     h2: "What recovery looks like",
-    text: "It depends on the procedure, but with minimally invasive surgery most of my patients walk the same day, go home within 24 to 48 hours, and return to light activity in two to four weeks. You'll leave with a clear recovery plan and scheduled follow-ups — and my personal WhatsApp for anything that comes up.",
+    text: "It depends on the procedure. We want you back to your life as soon as possible; we'll go over the timeline for your case at your consultation. You'll leave with a clear recovery plan and scheduled follow-ups, and we're happy to help you on WhatsApp.",
   },
   cta: {
     h2: "Were you told you need spine surgery?",
-    sub: "A timely second opinion is worth a lot. Get a free assessment of your case, or message me.",
+    sub: "A timely second opinion is worth a lot. Get a free assessment of your case, or message us.",
     evaluationCta: "Start my assessment",
-    whatsappCta: "Message me on WhatsApp",
+    whatsappCta: "Message us on WhatsApp",
   },
   whatsappMessage: "Hola Dr. Ancona, quiero una valoración de columna.",
 };

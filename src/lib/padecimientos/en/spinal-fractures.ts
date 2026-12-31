@@ -37,7 +37,7 @@ export const spinalFractures: Padecimiento = {
     {
       titulo: "Kyphoplasty / vertebroplasty",
       texto:
-        "When the pain won't let up or keeps you from your daily life, bone cement stabilizes the vertebra from the inside, through a tiny incision. Most patients feel relief within hours to a few days — and go home the same day.",
+        "When the pain won't let up or keeps you from your daily life, bone cement stabilizes the vertebra from the inside, through a tiny incision. Most patients feel relief within hours to a few days.",
     },
     {
       titulo: "Surgery with instrumentation",

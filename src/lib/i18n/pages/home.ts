@@ -152,7 +152,7 @@ const HOME_ES: HomeContent = {
       },
       {
         title: "Atención personal, de inicio a fin",
-        text: "Te atiendo yo en la valoración, en el quirófano y en cada revisión — no un equipo rotativo. Mi WhatsApp responde, porque las urgencias no esperan.",
+        text: "Te atiendo yo en la valoración, en el quirófano y en cada revisión — no un equipo rotativo. Y para tu cita, por WhatsApp estamos atentos para atenderte con gusto.",
       },
     ],
     imageAlts: [
@@ -309,7 +309,7 @@ const HOME_EN: HomeContent = {
       },
       {
         title: "Personal care, from start to finish",
-        text: "I see you myself at every step — consultation, operating room, and every follow-up. Not a rotating team. I answer my own WhatsApp, because urgent problems can't wait.",
+        text: "I see you myself at every step — consultation, operating room, and every follow-up. Not a rotating team. And for appointments, we're happy to help you on WhatsApp.",
       },
     ],
     imageAlts: [

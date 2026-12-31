@@ -48,7 +48,7 @@ export const herniatedDisc: Padecimiento = {
     "We exhaust every conservative option first, because many herniated discs get better that way. But when surgery is what your case needs, my fellowship training in minimally invasive surgery has you walking the same day — and back to your life in weeks, not months.",
   comoLoTrato: [
     "My first job is to confirm that your pain really comes from a herniated disc — not all pain that runs down the leg comes from one. We sort that out with a physical exam and, when your case calls for it, an MRI.",
-    "If it is a herniated disc, we start with conservative treatment: in my practice, surgery is the exception. And when surgery is the right call, my fellowship training lets me offer minimally invasive techniques: incisions measured in millimeters, home the same day or within 24 hours in most cases, and back to your life in weeks, not months.",
+    "If it is a herniated disc, we start with conservative treatment: in my practice, surgery is the exception. And when surgery is the right call, my fellowship training lets me offer minimally invasive techniques: incisions measured in millimeters, with the goal of getting you back to your life as soon as possible.",
   ],
   faq: [
     {
@@ -64,7 +64,7 @@ export const herniatedDisc: Padecimiento = {
     {
       pregunta: "If I need surgery, how long is the recovery?",
       respuesta:
-        "With the endoscopic technique, most of my patients walk the same day, go home within 24 hours, and return to light activity in 2 to 4 weeks. Everyone heals at their own pace — you'll get a clear plan and scheduled follow-ups.",
+        "Everyone heals at their own pace. We want you back to your life as soon as possible; we'll go over the timeline for your case at your consultation. You'll get a clear plan and scheduled follow-ups.",
     },
   ],
   testZone: "espalda-baja",

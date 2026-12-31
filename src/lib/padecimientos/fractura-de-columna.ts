@@ -37,7 +37,7 @@ export const fracturaDeColumna: Padecimiento = {
     {
       titulo: "Cifoplastia / vertebroplastia",
       texto:
-        "Cuando el dolor no cede o no te deja funcionar, el cemento óseo estabiliza la vértebra desde adentro, a través de una incisión mínima. El alivio del dolor suele sentirse en horas o pocos días, y la mayoría se va a casa el mismo día.",
+        "Cuando el dolor no cede o no te deja funcionar, el cemento óseo estabiliza la vértebra desde adentro, a través de una incisión mínima. El alivio del dolor suele sentirse en horas o pocos días.",
     },
     {
       titulo: "Cirugía con instrumentación",
