@@ -56,7 +56,7 @@ const SPINE_ES: SpineContent = {
       },
       {
         title: "Cifoplastia y vertebroplastia",
-        text: "Estabilización de fracturas vertebrales por compresión — frecuentes en osteoporosis — mediante cemento óseo. El alivio del dolor suele sentirse en horas.",
+        text: "Estabilización de fracturas vertebrales por compresión — frecuentes en osteoporosis — mediante cemento óseo. El alivio del dolor suele sentirse en horas o pocos días.",
       },
       {
         title: "Cirugía asistida por navegación",
@@ -111,7 +111,7 @@ const SPINE_EN: SpineContent = {
       },
       {
         title: "Kyphoplasty and vertebroplasty",
-        text: "Stabilization of vertebral compression fractures — common in osteoporosis — using bone cement. Most patients feel relief within hours.",
+        text: "Stabilization of vertebral compression fractures — common in osteoporosis — using bone cement. Most patients feel relief within hours to a few days.",
       },
       {
         title: "Navigation-assisted surgery",
