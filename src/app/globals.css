@@ -4,13 +4,13 @@
   /* Paleta de marca. Proporción guía: ~75–80 % neutros (background,
      primary-soft, blanco), 15–20 % primary y ≤5 % accent; los colores de
      estado solo dentro del evaluador. Contrastes WCAG sobre background. */
-  --color-primary: #0b3c5d; /* azul tinta profundo · 11.1:1 */
-  --color-primary-deep: #072b43; /* footer: separa del bloque CTA azul de arriba */
-  --color-primary-soft: #edf2f5; /* fondos de sección alternados (azul apagado) */
-  --color-accent: #1a6299; /* enlaces e interactivos · 6.2:1 */
-  --color-background: #fbfbf9; /* blanco cálido */
+  --color-primary: #0a2246; /* azul marino de la marca · 15.8:1 */
+  --color-primary-deep: #071833;
+  --color-primary-soft: #f4f1ea; /* hueso: fondos de sección alternados */
+  --color-accent: #24598c; /* enlaces e interactivos · 7.1:1 */
+  --color-background: #ffffff;
   --color-ink: #16232e; /* texto principal · 15.4:1 */
-  --color-muted: #5f6b76; /* texto secundario · 5.3:1 (ink/60 daba 4.3) */
+  --color-muted: #566273; /* texto secundario · 6.2:1 */
   --color-success: #2e7d5b; /* severidad leve · 4.8:1 */
   --color-warning: #9a5b0e; /* severidad moderada · 5.2:1 */
   --color-danger: #b23b30; /* severidad severa · 5.7:1 */
@@ -20,11 +20,11 @@
      primary da 5.8:1; sobre fondos claros se usa whatsapp-strong (5.0:1). */
   --color-whatsapp: #25d366;
   --color-whatsapp-strong: #15803d;
-  --color-star: #a87a2a; /* estrellas sobre claro: dorado apagado · 3.8:1 */
-  --color-star-on-dark: #d9b26a; /* estrellas sobre primary · 5.8:1 */
+  --color-star: #fbbc04; /* estrellas de Google (gráfico; el dato va en texto) */
+  --color-star-on-dark: #fbbc04;
 
   /* Tipografías conectadas a next/font */
-  --font-heading: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-montserrat), ui-sans-serif, system-ui, sans-serif;
   --font-body: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
 
   /* Curvas de movimiento. --ease-out e --ease-in-out reemplazan las de
@@ -37,9 +37,9 @@
   /* Tres niveles de profundidad, todos tintados con el azul de marca:
      `shadow-card` (reposo), `shadow-raised` (hover) y `shadow-overlay`
      (menús, drawers y barras flotantes). */
-  --shadow-card: 0 1px 2px rgba(11, 60, 93, 0.06), 0 4px 16px rgba(11, 60, 93, 0.08);
-  --shadow-raised: 0 2px 4px rgba(11, 60, 93, 0.06), 0 10px 28px rgba(11, 60, 93, 0.14);
-  --shadow-overlay: 0 8px 40px rgba(11, 60, 93, 0.18);
+  --shadow-card: 0 1px 2px rgba(10, 34, 70, 0.06), 0 4px 16px rgba(10, 34, 70, 0.08);
+  --shadow-raised: 0 2px 4px rgba(10, 34, 70, 0.06), 0 10px 28px rgba(10, 34, 70, 0.14);
+  --shadow-overlay: 0 8px 40px rgba(10, 34, 70, 0.18);
 }
 
 html {
@@ -153,6 +153,176 @@ body:has([data-mobile-action-bar]) {
 @media (prefers-reduced-motion: no-preference) {
   html {
     scroll-behavior: smooth;
+  }
+}
+
+/* Greca del pie de página, en azul marino. */
+.greca-pie {
+  height: 64px;
+  background: url(/img/greca/pie-cel.webp) 50% 0 / auto 100% repeat-x;
+}
+
+@media (min-width: 768px) {
+  .greca-pie {
+    height: 112px;
+    background-image: url(/img/greca/pie.webp);
+  }
+}
+
+/* Cirugía de columna: la greca corre arriba, baja por la pilastra de la misma
+   piedra y se vuelve columna. Todo es imagen quieta. --u son los píxeles por
+   unidad de piedra (el friso mide 14.208 u de alto y se repite cada 267.12 u);
+   --p es la distancia de la pilastra al borde derecho de la caja. */
+.columna-greca {
+  overflow: hidden;
+  --friso: url(/img/greca/friso-hueso-cel.webp);
+  --u: 5.2px;
+  --p: 0px;
+}
+
+.columna-greca .caja {
+  position: relative;
+  padding-top: calc(12.85*var(--u));
+}
+
+.columna-greca .friso {
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  left: -100vw;
+  right: -100vw;
+  height: calc(14.208*var(--u));
+  background: var(--friso) repeat-x right calc(100vw + var(--p) + 7.1*var(--u) - 249.04*var(--u)) top 0/calc(267.12*var(--u)) auto;
+  pointer-events: none;
+}
+
+.columna-greca .nicho {
+  position: relative;
+  height: calc(58.86*var(--u));
+}
+
+.columna-greca .nicho::after {
+  content: "";
+  position: absolute;
+  z-index: 3;
+  left: 0;
+  right: 0;
+  bottom: calc(-1*var(--u));
+  height: calc(3*var(--u));
+  background: url(/img/greca/repisa-hueso.webp) repeat-x 0 0/calc(60*var(--u)) auto;
+}
+
+.columna-greca .foto {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: 60% 50%;
+}
+
+.con-columna .foto {
+  width: calc(100% - 14.1*var(--u));
+}
+
+.columna-greca .pilastra {
+  position: absolute;
+  z-index: 2;
+  top: calc(-2.55*var(--u));
+  bottom: 0;
+  right: var(--p);
+  width: calc(14.2*var(--u));
+}
+
+.pilastra i {
+  position: absolute;
+  left: 0;
+  display: block;
+  width: calc(15.083*var(--u));
+  background-size: 100% auto;
+}
+
+.pilastra .fuste {
+  z-index: 1;
+  top: 0;
+  height: calc(59.42*var(--u));
+  background-image: url(/img/greca/pilastra-hueso.webp);
+  background-repeat: no-repeat;
+}
+
+.pilastra .muro {
+  top: calc(59.36*var(--u));
+  bottom: 0;
+  background-image: url(/img/greca/muro-hueso.webp);
+  background-repeat: repeat-y;
+}
+
+.pilastra .basa {
+  display: none;
+}
+
+.columna-greca .texto {
+  padding: calc(1*var(--u) + 32px) 16px 48px;
+}
+
+@media (min-width:640px) {
+  .columna-greca {
+    --u: 7px;
+    --friso: url(/img/greca/friso-hueso.webp);
+  }
+}
+
+@media (min-width:1024px) {
+  .columna-greca {
+    --u: 9.2px;
+    --p: calc(16px + .6*var(--u));
+  }
+
+  .columna-greca .caja {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: stretch;
+  }
+
+  .columna-greca .nicho {
+    flex: 0 0 calc(404px + 14.8*var(--u) + 16px);
+    height: auto;
+    min-height: calc(58.86*var(--u));
+  }
+
+  .columna-greca .nicho::after {
+    display: none;
+  }
+
+  .columna-greca .foto {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: calc(100% - 16px);
+  }
+
+  .con-columna .foto {
+    width: calc(100% - 14.7*var(--u) - 16px);
+  }
+
+  .columna-greca .foto {
+    object-position: 67% 50%;
+  }
+
+  .pilastra .basa {
+    z-index: 2;
+    display: block;
+    left: calc(-.6*var(--u));
+    bottom: 0;
+    width: calc(16.29*var(--u));
+    height: calc(1.95*var(--u));
+    background: url(/img/greca/basa-hueso.webp) no-repeat 0 0/100% auto;
+  }
+
+  .columna-greca .texto {
+    flex: 1;
+    align-self: center;
+    padding: 34px 40px 34px 16px;
   }
 }
 

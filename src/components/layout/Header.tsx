@@ -31,14 +31,14 @@ function Logo({
       <Image
         src="/logo.png"
         alt={alt}
-        width={527}
-        height={512}
+        width={420}
+        height={415}
         priority
-        className="h-9 w-auto shrink-0 min-[400px]:h-10 lg:h-11"
+        className="h-11 w-auto shrink-0 lg:h-12"
       />
       <span className="flex min-w-0 flex-col leading-none">
         <span className="truncate font-heading text-base font-bold text-primary min-[400px]:text-lg lg:text-base xl:text-lg">
-          Dr. Angel Ancona
+          Dr. Ángel Ancona
         </span>
         {/* La bajada se oculta en móvil para que el header quepa en una sola
             línea junto al chip de idioma; reaparece desde sm. Entre lg y xl
@@ -47,10 +47,10 @@ function Logo({
             cada uno sin envolver: el bloque crece en alto pero ocupa menos
             ancho que la antigua línea única. */}
         <span className="mt-0.5 hidden flex-col leading-tight sm:flex lg:hidden xl:flex">
-          <span className="whitespace-nowrap font-body text-[0.6875rem] font-medium uppercase tracking-[0.16em] text-ink/70">
+          <span className="whitespace-nowrap font-body text-[0.6875rem] font-medium uppercase tracking-[0.05em] text-ink/70">
             {tagline.line1}
           </span>
-          <span className="whitespace-nowrap font-body text-[0.6875rem] font-medium uppercase tracking-[0.16em] text-ink/70">
+          <span className="whitespace-nowrap font-body text-[0.6875rem] font-medium uppercase tracking-[0.05em] text-ink/70">
             {tagline.line2}
           </span>
         </span>
@@ -156,7 +156,7 @@ export default function Header({
           borde y la sombra solo aparecen al hacer scroll. Con
           prefers-reduced-transparency el fondo vuelve a ser sólido. */}
       <header
-        className={`sticky top-0 z-[60] border-b bg-background/80 backdrop-blur-md backdrop-saturate-150 transition-[border-color,box-shadow] duration-200 ease-out [@media(prefers-reduced-transparency:reduce)]:bg-background ${
+        className={`sticky top-0 z-[60] border-b bg-background/90 backdrop-blur-md transition-[border-color,box-shadow] duration-200 ease-out [@media(prefers-reduced-transparency:reduce)]:bg-background ${
           scrolled
             ? "border-ink/10 shadow-card"
             : "border-transparent shadow-none"

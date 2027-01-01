@@ -60,9 +60,9 @@ import { toPdfSafeName } from "@/lib/evaluacion/pdf/safe-text";
 Font.registerHyphenationCallback((word) => [word]);
 
 const C = {
-  primary: "#0B3C5D",
-  accent: "#1A6299",
-  bg: "#FBFBF9",
+  primary: "#0A2246",
+  accent: "#24598C",
+  bg: "#FFFFFF",
   ink: "#16232E",
   success: "#2E7D5B",
   warning: "#9A5B0E",
@@ -78,7 +78,7 @@ const PHONE_DISPLAY = "999 297 2613";
 
 // Estilo del QR en UN solo lugar: placa blanca con puntos azul tinta
 // (contraste correcto y detectable).
-const QR_STYLE = { fg: "#0B3C5D", bgPlate: true };
+const QR_STYLE = { fg: "#0A2246", bgPlate: true };
 
 // Color de la pill de nivel (la etiqueta de texto sale de la capa i18n).
 const LEVEL_COLOR: Record<NonUrgentLevel, string> = {
@@ -412,7 +412,7 @@ function CtaBlock({
         </Link>
         <Text
           style={{
-            color: "#FBFBF9",
+            color: "#FFFFFF",
             opacity: 0.8,
             fontSize: 6.5,
             marginTop: 3,

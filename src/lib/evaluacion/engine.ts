@@ -94,7 +94,7 @@ export const EVAL_PALETTE = {
   bgRojo: "#F9EAE8",
   bgNa: "#F1F4F6",
   bgModerada: "#FAF1E3",
-  bgStandard: "#EDF2F5", // = --color-primary-soft
+  bgStandard: "#F4F1EA", // = --color-primary-soft
   // Tonos vivos: solo borde, barra, ícono y glifo.
   lineVerde: "#2E7D5B", // = --color-success
   lineAmarillo: "#E3B505",
@@ -106,8 +106,8 @@ export const EVAL_PALETTE = {
   textNaranja: "#9A4415", // 5.8:1
   danger: "#B23B30", // = --color-danger · 5.0:1 (línea y texto)
   warning: "#9A5B0E", // = --color-warning · 4.8:1 (línea y texto)
-  muted: "#5F6B76", // = --color-muted · 4.9:1
-  primary: "#0B3C5D", // = --color-primary
+  muted: "#566273", // = --color-muted · 4.9:1
+  primary: "#0A2246", // = --color-primary
 } as const;
 
 /** Trío de color de un estado: fondo, tono vivo (gráfico) y tono de texto. */

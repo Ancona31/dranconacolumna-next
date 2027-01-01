@@ -1,7 +1,9 @@
 import { Crosshair, ClipboardList, FileText } from "lucide-react";
+import ButtonLink from "@/components/ui/Button";
 import Reveal from "@/components/ui/Reveal";
 import type { Locale } from "@/lib/i18n/types";
 import { getHomeContent } from "@/lib/i18n/pages/home";
+import { routeFor } from "@/lib/i18n/slug-map";
 
 const ICONS = [Crosshair, ClipboardList, FileText];
 
@@ -37,6 +39,13 @@ export default function HowItWorks({ locale }: { locale: Locale }) {
               </Reveal>
             );
           })}
+        </div>
+
+        <div className="mt-10 text-center">
+          <ButtonLink href={routeFor("/evaluacion", locale)} size="lg">
+            {c.cta}
+            <span aria-hidden="true">→</span>
+          </ButtonLink>
         </div>
       </div>
     </section>

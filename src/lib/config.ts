@@ -25,10 +25,14 @@ export const TAGLINE_LINES = {
   line2: "CIRUGÍA DE COLUMNA VERTEBRAL",
 };
 
-export const DOCTOR_FULL_NAME = "Dr. Angel M. Ancona Pérez";
+export const DOCTOR_FULL_NAME = "Dr. Ángel M. Ancona Pérez";
 
 // Celular del doctor (WhatsApp), con lada de México.
 export const WHATSAPP_PHONE = "529992972613";
+
+/** Opiniones de la ficha de Google (calificación 5.0), vistas el 1 ene 2027.
+ *  Es un dato fijo: se actualiza a mano. */
+export const GOOGLE_REVIEWS_COUNT = 18;
 
 export const CONTACT_EMAIL = "drangelmanconaperez@gmail.com";
 
@@ -49,5 +53,5 @@ export const SITE_VIEWPORT: Viewport = {
   initialScale: 1,
   viewportFit: "cover",
   interactiveWidget: "resizes-content",
-  themeColor: "#fbfbf9",
+  themeColor: "#ffffff",
 };

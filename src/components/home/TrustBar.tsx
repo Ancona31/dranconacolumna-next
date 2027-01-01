@@ -1,4 +1,3 @@
-import { Star } from "lucide-react";
 import { CEDULA_PROFESIONAL, CEDULA_ESPECIALIDAD } from "@/lib/config";
 import type { Locale } from "@/lib/i18n/types";
 import { getHomeContent } from "@/lib/i18n/pages/home";
@@ -7,7 +6,7 @@ export default function TrustBar({ locale }: { locale: Locale }) {
   const c = getHomeContent(locale).trust;
 
   const items = [
-    { key: "rating", node: <RatingItem label={c.rating} /> },
+    { key: "specialty", node: <span>{c.specialty}</span> },
     { key: "cirugias", node: <span>{c.surgeries}</span> },
     {
       key: "cedula",
@@ -62,20 +61,6 @@ export default function TrustBar({ locale }: { locale: Locale }) {
         </ul>
       </div>
     </section>
-  );
-}
-
-function RatingItem({ label }: { label: string }) {
-  return (
-    <span className="flex items-center gap-1">
-      <Star
-        className="h-4 w-4 text-star-on-dark"
-        strokeWidth={1.5}
-        fill="currentColor"
-        aria-hidden="true"
-      />
-      <span>{label}</span>
-    </span>
   );
 }
 
