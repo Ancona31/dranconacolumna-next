@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import HeroBodyMap from "@/components/home/HeroBodyMap";
 import TrustBar from "@/components/home/TrustBar";
 import HowItWorks from "@/components/home/HowItWorks";
-import Differentiators from "@/components/home/Differentiators";
+import SpineSpecialty from "@/components/home/SpineSpecialty";
+import Orthopedics from "@/components/home/Orthopedics";
 import ConditionsBodyMap from "@/components/home/ConditionsBodyMap";
 import AboutDoctor from "@/components/home/AboutDoctor";
 import GoogleReviews from "@/components/home/GoogleReviews";
@@ -21,11 +22,12 @@ export default function HomePage() {
     <>
       <HeroBodyMap locale="es" />
       <TrustBar locale="es" />
-      <HowItWorks locale="es" />
-      <Differentiators locale="es" />
-      <ConditionsBodyMap locale="es" />
       <AboutDoctor locale="es" />
       <GoogleReviews locale="es" />
+      <ConditionsBodyMap locale="es" />
+      <SpineSpecialty locale="es" />
+      <Orthopedics locale="es" />
+      <HowItWorks locale="es" />
       <InsuranceBar locale="es" />
       <Locations locale="es" />
     </>

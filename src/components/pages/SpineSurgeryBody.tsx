@@ -3,8 +3,6 @@ import ButtonLink, {
   PAIRED_CTA_WIDTH,
 } from "@/components/ui/Button";
 import Image from "next/image";
-import { Microscope, Wrench, Syringe, Monitor } from "lucide-react";
-import Reveal from "@/components/ui/Reveal";
 import { buildWhatsAppLink } from "@/lib/whatsapp";
 import WhatsAppLink from "@/components/analytics/WhatsAppLink";
 import type { Locale } from "@/lib/i18n/types";
@@ -12,8 +10,6 @@ import { waMessage } from "@/lib/i18n";
 import { routeFor } from "@/lib/i18n/slug-map";
 import { getSpineContent } from "@/lib/i18n/pages/spine-surgery";
 import WhatsAppIcon from "@/components/ui/WhatsAppIcon";
-
-const TECH_ICONS = [Microscope, Wrench, Syringe, Monitor];
 
 export default function SpineSurgeryBody({ locale }: { locale: Locale }) {
   const c = getSpineContent(locale);
@@ -75,26 +71,7 @@ export default function SpineSurgeryBody({ locale }: { locale: Locale }) {
             {c.techniques.intro}
           </p>
 
-          <div className="mt-10 grid gap-6 md:grid-cols-2">
-            {c.techniques.cards.map((card, i) => {
-              const Icon = TECH_ICONS[i];
-              return (
-                <Reveal key={card.title} className="flex min-w-0">
-                  <div className="flex min-w-0 flex-1 flex-col rounded-2xl border border-primary/10 bg-background p-6">
-                    <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-primary-soft text-primary">
-                      <Icon className="h-6 w-6" strokeWidth={1.5} />
-                    </div>
-                    <h3 className="break-words mt-4 font-heading text-lg font-bold text-primary">
-                      {card.title}
-                    </h3>
-                    <p className="mt-3 font-body break-words text-ink/75">{card.text}</p>
-                  </div>
-                </Reveal>
-              );
-            })}
-          </div>
-
-          <p className="mt-8 max-w-3xl font-body text-sm text-muted">
+          <p className="mt-6 max-w-3xl font-body text-sm text-muted">
             {c.techniques.closing}
           </p>
         </div>

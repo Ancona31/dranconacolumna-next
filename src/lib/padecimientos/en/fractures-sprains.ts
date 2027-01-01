@@ -46,10 +46,10 @@ export const fracturesSprains: Padecimiento = {
     },
   ],
   citaDoctor:
-    "My job isn't done when the bone heals — it's done when you're using your limb again without thinking about it.",
+    "My job isn't done when the bone heals — it continues through your rehab.",
   comoLoTrato: [
     'In Mexico, my specialty is literally called "Traumatología y Ortopedia" — trauma is half the name. I treat fractures and sprains urgently, with a simple principle — classify precisely to treat exactly: X-rays in the right views, grading the injury, and a plan that matches it, from a functional brace to fixation surgery.',
-    "And I give rehab the credit it deserves: the cast or the surgery is half the treatment; getting back your motion, strength, and confidence is the other half. My job isn't done when the bone heals — it's done when you're using your limb again without thinking about it.",
+    "And I give rehab the credit it deserves: the cast or the surgery is half the treatment; getting back your motion, strength, and confidence is the other half. My job isn't done when the bone heals — it continues through your rehab.",
   ],
   faq: [
     {

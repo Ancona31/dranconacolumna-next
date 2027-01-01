@@ -45,7 +45,7 @@ export const neckPain: Padecimiento = {
     },
   ],
   citaDoctor:
-    "Most neck pain gets better with the right diagnosis and a good plan. And for the cases that do need cervical spine surgery, I perform it with specialized techniques — keeping your nerves safe.",
+    "Most neck pain gets better with the right diagnosis and a good plan. And for the cases that do need cervical spine surgery, I perform it with specialized techniques.",
   comoLoTrato: [
     "With your neck, my exam is built to answer one question: is the pain coming from muscle, from the joints, or from a pinched nerve? Those are three different problems with three different treatments — and mixing them up is the reason so much neck pain becomes chronic.",
     "Most of my neck pain patients never need surgery or an MRI: they need the right diagnosis and the right plan. And the few surgical cases — the ones with real compression — benefit enormously from being caught early, before the nerve or the spinal cord pays the price.",

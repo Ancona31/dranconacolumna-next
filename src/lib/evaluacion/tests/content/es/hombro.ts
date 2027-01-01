@@ -161,7 +161,7 @@ export const hombroContentEs: TestContent = {
     ],
     moderada: [
       "Tu puntaje indica que el hombro ya limita actividades de tu día a día de forma importante. Este patrón es frecuente en lesiones del manguito rotador y en la inflamación del hombro — distinguirlo requiere exploración física y, con frecuencia, estudios de imagen.",
-      "Detectarlo a tiempo evita que la limitación avance. Una valoración te dará un diagnóstico con nombre y apellido, y un plan concreto.",
+      "Detectarlo a tiempo puede ayudar a evitar que la limitación avance. Una valoración te dará un diagnóstico con nombre y apellido, y un plan concreto.",
     ],
     severa: [
       "Tu puntaje refleja una limitación importante: tu hombro está condicionando desde vestirte hasta cargar. Con este nivel de impacto, posponer el diagnóstico puede costar movilidad difícil de recuperar.",

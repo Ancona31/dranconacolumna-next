@@ -44,6 +44,26 @@ const LEAVE_DELAY = 140;
  */
 const HOVER_INTENT = 70;
 
+// Celular: primero lo que más se busca; coincide con las zonas de la portada.
+const PRIMERO_COLUMNA: readonly ConditionSlug[] = [
+  "hernia-de-disco",
+  "ciatica",
+  "canal-lumbar-estrecho",
+  "dolor-de-cuello",
+];
+const PRIMERO_ORTOPEDIA: readonly ConditionSlug[] = [
+  "dolor-de-rodilla",
+  "dolor-de-hombro",
+  "dolor-de-cadera",
+];
+const ordena = (
+  lista: readonly Condition[],
+  primero: readonly ConditionSlug[],
+) => [
+  ...primero.flatMap((slug) => lista.filter((c) => c.slug === slug)),
+  ...lista.filter((c) => !primero.includes(c.slug)),
+];
+
 const noopSubscribe = () => () => {};
 
 export default function ConditionsBodyMap({
@@ -54,6 +74,9 @@ export default function ConditionsBodyMap({
   const [active, setActive] = useState<ConditionSlug | null>(null);
   // Pausa del 3D (WCAG 2.2.2): detiene recorrido, giro y latidos.
   const [paused, setPaused] = useState(false);
+  // Celular: en la home la lista va corta y el resto se abre con un toque. En
+  // el índice (h1) salen todos desde el principio.
+  const [todos, setTodos] = useState(headingAs === "h1");
   const hoverMode = useMediaQuery(HOVER_MQ);
   const finePointer = useMediaQuery(FINE_POINTER_MQ);
   const lowScreen = useMediaQuery(LOW_MQ);
@@ -86,6 +109,21 @@ export default function ConditionsBodyMap({
     layoutKey: headerH,
     onChange: (slug) => (slug ? activate(slug) : deactivate()),
   });
+
+  // Abre la lista completa. El botón desaparece, así que el foco pasa al primer
+  // padecimiento que estaba oculto (con teclado o lector no se pierde el lugar).
+  const showAll = () => {
+    setTodos(true);
+    const firstHidden = ordena(columna, PRIMERO_COLUMNA)[PRIMERO_COLUMNA.length];
+    requestAnimationFrame(() => {
+      const cards = listsRef.current?.querySelectorAll<HTMLElement>(
+        `[data-condition="${firstHidden.slug}"]`,
+      );
+      Array.from(cards ?? [])
+        .find((el) => el.offsetParent !== null)
+        ?.focus({ preventScroll: true });
+    });
+  };
 
   const nombreOf = (slug: ConditionSlug) => cc.items[slug].nombre;
   const detalleOf = (slug: ConditionSlug) => cc.items[slug].detalle;
@@ -178,9 +216,9 @@ export default function ConditionsBodyMap({
         <Link
           href={hrefOf(c.slug)}
           {...cardEvents(c.slug)}
-          className={`group flex min-h-[76px] items-center gap-3 rounded-2xl border bg-background p-4 transition-[translate,scale,border-color,box-shadow] duration-150 ease-out hover:-translate-y-0.5 hover:border-accent hover:shadow-raised active:scale-[0.98] ${cardScroll} ${
+          className={`group flex min-h-[64px] items-center gap-2 border-b px-1 py-3 transition-[background-color,border-color] duration-150 ease-out hover:border-accent ${cardScroll} ${
             highlighted
-              ? "-translate-y-0.5 border-accent shadow-raised"
+              ? "border-accent bg-primary-soft"
               : "border-ink/10"
           }`}
         >
@@ -200,8 +238,8 @@ export default function ConditionsBodyMap({
         <Link
           href={hrefOf(c.slug)}
           {...cardEvents(c.slug)}
-          className={`group flex min-h-[48px] items-center gap-3 rounded-2xl border bg-background px-[14px] py-[13px] transition-[translate,scale,border-color,box-shadow] duration-150 ease-out hover:border-accent hover:shadow-raised active:scale-[0.98] ${cardScroll} ${
-            highlighted ? "border-accent shadow-raised" : "border-ink/10"
+          className={`group flex min-h-[52px] items-center gap-2 border-b px-1 py-3 transition-[background-color,border-color] duration-150 ease-out ${cardScroll} ${
+            highlighted ? "border-accent bg-primary-soft" : "border-ink/10"
           }`}
         >
           {renderDot(highlighted, "sm")}
@@ -289,7 +327,7 @@ export default function ConditionsBodyMap({
               header) y las listas pasan por debajo. Pantalla baja (< lg y
               ≤ 600 px de alto): el 3D va en el flujo normal, sin fijarse. Un
               solo lienzo WebGL para todos los anchos. */}
-          <div className={`${isPage ? "" : "mt-8 md:mt-10 "}lg:grid lg:grid-cols-[minmax(0,0.9fr)_1fr_1fr] xl:grid-cols-[minmax(0,1.1fr)_1fr_1fr] lg:items-start lg:gap-8`}>
+          <div className={`${isPage ? "" : "mt-8 md:mt-10 "}lg:grid lg:grid-cols-[minmax(0,1.35fr)_1fr_1fr] lg:items-start lg:gap-8`}>
             {/* "Tapete" del color de la sección: tapa las tarjetas que pasan
                 por debajo del escenario fijo, incluidas sus esquinas. El
                 degradado de 20 px (::after) las desvanece en vez de cortarlas
@@ -347,7 +385,7 @@ export default function ConditionsBodyMap({
                 {/* Columna */}
                 <div>
                   <GroupHeading className={groupLabelClass}>{grupoLabel("columna")}</GroupHeading>
-                  <ul role="list" className="mt-4 space-y-3">
+                  <ul role="list" className="mt-3">
                     {columna.map(renderCard)}
                   </ul>
                 </div>
@@ -355,7 +393,7 @@ export default function ConditionsBodyMap({
                 {/* Ortopedia y traumatología */}
                 <div>
                   <GroupHeading className={groupLabelClass}>{grupoLabel("ortopedia")}</GroupHeading>
-                  <ul role="list" className="mt-4 space-y-3">
+                  <ul role="list" className="mt-3">
                     {ortopedia.map(renderCard)}
                   </ul>
 
@@ -381,19 +419,32 @@ export default function ConditionsBodyMap({
                 {/* Columna */}
                 <div className="mt-5">
                   <GroupHeading className={groupLabelClass}>{grupoLabel("columna")}</GroupHeading>
-                  <ul role="list" className="mt-3 flex flex-col gap-2">
-                    {columna.map(renderMobileCard)}
+                  <ul role="list" className="mt-2 flex flex-col">
+                    {ordena(columna, PRIMERO_COLUMNA)
+                      .slice(0, todos ? undefined : PRIMERO_COLUMNA.length)
+                      .map(renderMobileCard)}
                   </ul>
                 </div>
 
                 {/* Ortopedia y traumatología */}
                 <div className="mt-8">
                   <GroupHeading className={groupLabelClass}>{grupoLabel("ortopedia")}</GroupHeading>
-                  <ul role="list" className="mt-3 flex flex-col gap-2">
-                    {ortopedia.map(renderMobileCard)}
+                  <ul role="list" className="mt-2 flex flex-col">
+                    {ordena(ortopedia, PRIMERO_ORTOPEDIA)
+                      .slice(0, todos ? undefined : PRIMERO_ORTOPEDIA.length)
+                      .map(renderMobileCard)}
                   </ul>
                 </div>
 
+                {!todos && (
+                  <button
+                    type="button"
+                    onClick={showAll}
+                    className="mt-4 flex min-h-12 w-full items-center justify-center rounded-full border border-primary font-body text-[15px] font-semibold text-primary transition-[background-color,color,scale] duration-150 ease-out active:scale-[0.98]"
+                  >
+                    {cc.showAll}
+                  </button>
+                )}
                 {/* CTA punteado a ancho completo. */}
                 <Link
                   href={evaluacionHref}

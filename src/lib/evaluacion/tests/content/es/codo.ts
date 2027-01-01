@@ -199,7 +199,7 @@ export const codoContentEs: TestContent = {
     ],
     moderada: [
       "Tu puntaje indica que el codo ya interfiere con actividades de tu día a día. Este patrón aparece en tendinitis, sobrecargas y otras lesiones del codo — distinguirlas requiere exploración física dirigida.",
-      "Atenderlo a tiempo evita que se vuelva crónico. Una valoración te dará un diagnóstico con nombre y apellido, y un plan concreto.",
+      "Atenderlo a tiempo puede ayudar a evitar que se vuelva crónico. Una valoración te dará un diagnóstico con nombre y apellido, y un plan concreto.",
     ],
     severa: [
       "Tu puntaje refleja una limitación importante: tu codo está condicionando desde comer hasta trabajar. Un cuadro con este impacto necesita diagnóstico preciso pronto.",

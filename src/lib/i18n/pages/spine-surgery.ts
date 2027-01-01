@@ -15,7 +15,6 @@ export interface SpineContent {
   techniques: {
     h2: string;
     intro: string;
-    cards: { title: string; text: string }[];
     closing: string;
   };
   recovery: { h2: string; text: string };
@@ -35,7 +34,7 @@ const SPINE_ES: SpineContent = {
   hero: {
     eyebrow: "Mi subespecialidad",
     h1: "Cirugía de columna",
-    text: "La columna es mi alta especialidad: cervical, dorsal y lumbar. Mi trabajo es identificar con precisión qué necesita tu caso — y cuando la cirugía es la mejor opción para ti, la realizo con las técnicas de mínima invasión más avanzadas: incisiones milimétricas que, en casos indicados, pueden permitir menos dolor y una recuperación más rápida.",
+    text: "La columna es mi alta especialidad: cervical, dorsal y lumbar. Mi trabajo es identificar con precisión qué necesita tu caso. Cuando la cirugía es la mejor opción para ti, me enfoco en procedimientos de mínima invasión, como la endoscopia, si tu caso lo permite.",
   },
   when: {
     h2: "Cuándo se considera la cirugía",
@@ -44,35 +43,17 @@ const SPINE_ES: SpineContent = {
   techniques: {
     h2: "Técnicas de mínima invasión: cuándo sí y cuándo no",
     intro:
-      "Mi formación de alta especialidad incluye técnicas de mínima invasión: operar a través de incisiones de uno a dos centímetros, respetando el músculo, con menos sangrado y recuperación más rápida. No todos los casos son candidatos a mínima invasión, y evaluar eso con precisión es parte de mi especialidad — para ofrecerte siempre la técnica más adecuada a tu caso. Cuando tu caso lo permite, estas son las técnicas que uso:",
-    cards: [
-      {
-        title: "Microdiscectomía endoscópica",
-        text: "Extracción de la hernia de disco a través de un endoscopio, con incisión menor a un centímetro. En la mayoría de los casos, alta el mismo día o en 24 horas.",
-      },
-      {
-        title: "Instrumentación percutánea",
-        text: "Tornillos y barras colocados a través de la piel, sin cortar los músculos de la espalda. Menos sangrado y menos dolor postoperatorio.",
-      },
-      {
-        title: "Cifoplastia y vertebroplastia",
-        text: "Estabilización de fracturas vertebrales por compresión — frecuentes en osteoporosis — mediante cemento óseo. El alivio del dolor suele sentirse en horas.",
-      },
-      {
-        title: "Cirugía asistida por navegación",
-        text: "Guía por imagen en tiempo real para colocar cada implante con precisión milimétrica y máxima seguridad para tus nervios.",
-      },
-    ],
+      "Mi formación de alta especialidad incluye técnicas de mínima invasión, como la endoscopia. No todos los casos son candidatos, y evaluar eso con precisión es parte de mi especialidad. El plan lo decidimos juntos en consulta.",
     closing:
       "¿Tu caso no es candidato a mínima invasión? También realizo cirugía abierta cuando es lo más seguro — la técnica se elige por tu anatomía y tu diagnóstico, no por moda.",
   },
   recovery: {
     h2: "Cómo es la recuperación",
-    text: "Depende del procedimiento, pero en cirugía de mínima invasión la mayoría de mis pacientes camina el mismo día, se va a casa en 24 a 48 horas y retoma actividades ligeras en dos a cuatro semanas. Te entrego un plan de recuperación claro y revisiones programadas — y mi WhatsApp para el camino.",
+    text: "Depende del procedimiento. Buscamos que vuelvas a tu vida lo antes posible; los tiempos de tu caso los platicamos en consulta. Te entrego un plan de recuperación claro y revisiones programadas, y por WhatsApp estamos atentos para atenderte.",
   },
   cta: {
     h2: "¿Te dijeron que necesitas cirugía de columna?",
-    sub: "Una segunda opinión a tiempo vale mucho. Evalúa tu caso gratis o escríbeme.",
+    sub: "Una segunda opinión a tiempo vale mucho. Evalúa tu caso gratis o escríbenos.",
     evaluationCta: "Hacer mi evaluación",
     whatsappCta: "Escribir por WhatsApp",
   },
@@ -90,7 +71,7 @@ const SPINE_EN: SpineContent = {
   hero: {
     eyebrow: "My subspecialty",
     h1: "Spine surgery",
-    text: "The spine is my fellowship specialty: cervical, thoracic, and lumbar. My job is to identify precisely what your case needs — and when surgery is the best option for you, I perform it with the most advanced minimally invasive techniques: incisions measured in millimeters that, in appropriate cases, may allow for less pain and a faster recovery.",
+    text: "The spine is my fellowship specialty: cervical, thoracic, and lumbar. My job is to identify precisely what your case needs. When surgery is the best option for you, I focus on minimally invasive procedures, such as endoscopic surgery, if your case allows.",
   },
   when: {
     h2: "When surgery is considered",
@@ -99,37 +80,19 @@ const SPINE_EN: SpineContent = {
   techniques: {
     h2: "Minimally invasive techniques: when they're an option — and when they're not",
     intro:
-      "My fellowship training includes minimally invasive techniques: operating through incisions of one to two centimeters — less than an inch — sparing the muscle, with less bleeding and a faster recovery. Not every case is a candidate for minimally invasive surgery, and knowing exactly which ones are is part of my specialty — so you always get the technique best suited to your case. When your case allows it, these are the techniques I use:",
-    cards: [
-      {
-        title: "Endoscopic microdiscectomy",
-        text: "Removal of the herniated disc through an endoscope, with an incision under one centimeter. Most patients go home the same day or within 24 hours.",
-      },
-      {
-        title: "Percutaneous instrumentation",
-        text: "Screws and rods placed through the skin, without cutting the back muscles. Less bleeding and less pain after surgery.",
-      },
-      {
-        title: "Kyphoplasty and vertebroplasty",
-        text: "Stabilization of vertebral compression fractures — common in osteoporosis — using bone cement. Most patients feel relief within hours.",
-      },
-      {
-        title: "Navigation-assisted surgery",
-        text: "Real-time image guidance to place each implant with pinpoint precision, keeping your nerves safe.",
-      },
-    ],
+      "My fellowship training includes minimally invasive techniques, such as endoscopic surgery. Not every case is a candidate, and knowing which ones are is part of my specialty. We decide on the plan together at your consultation.",
     closing:
       "Not a candidate for minimally invasive surgery? I also perform open surgery when it's the safest option — I choose the technique based on your anatomy and your diagnosis, not on trends.",
   },
   recovery: {
     h2: "What recovery looks like",
-    text: "It depends on the procedure, but with minimally invasive surgery most of my patients walk the same day, go home within 24 to 48 hours, and return to light activity in two to four weeks. You'll leave with a clear recovery plan and scheduled follow-ups — and my personal WhatsApp for anything that comes up.",
+    text: "It depends on the procedure. We want you back to your life as soon as possible; we'll go over the timeline for your case at your consultation. You'll leave with a clear recovery plan and scheduled follow-ups, and we're happy to help you on WhatsApp.",
   },
   cta: {
     h2: "Were you told you need spine surgery?",
-    sub: "A timely second opinion is worth a lot. Get a free assessment of your case, or message me.",
+    sub: "A timely second opinion is worth a lot. Get a free assessment of your case, or message us.",
     evaluationCta: "Start my assessment",
-    whatsappCta: "Message me on WhatsApp",
+    whatsappCta: "Message us on WhatsApp",
   },
   whatsappMessage: "Hola Dr. Ancona, quiero una valoración de columna.",
 };

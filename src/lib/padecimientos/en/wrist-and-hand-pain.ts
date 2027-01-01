@@ -20,7 +20,7 @@ export const wristAndHandPain: Padecimiento = {
       comoSeSiente:
         "Tingling and numbness in those three fingers that wakes you at night and makes you shake your hand to bring it back. It shows up when holding your phone, the steering wheel, a book. Over time: clumsiness with buttons and coins, and loss of thumb strength.",
       comoSeTrata:
-        "A night splint and activity changes in recent cases. If it persists, an injection settles the tunnel and confirms the diagnosis along the way. Once the nerve shows damage on the electromyography, surgical release is what's indicated: a short, outpatient procedure, and one of the most rewarding there is.",
+        "A night splint and activity changes in recent cases. If it persists, an injection settles the tunnel and confirms the diagnosis along the way. Once the nerve shows damage on the electromyography, surgical release is what's indicated: a short, outpatient procedure.",
     },
     {
       nombre: "Trigger finger",
@@ -29,7 +29,7 @@ export const wristAndHandPain: Padecimiento = {
       comoSeSiente:
         "The finger locks as you close it and snaps as you straighten it, sometimes with an audible click. It hurts at the base of the finger, especially in the mornings. In advanced cases the finger stays locked and you have to straighten it with your other hand.",
       comoSeTrata:
-        "Physical therapy can be tried. If there's no improvement, surgical release is the best option: the pulley is opened, the tendon glides freely again, and the result is immediate. It's a quick, outpatient procedure.",
+        "Physical therapy can be tried. If there's no improvement, surgical release is the best option: the pulley is opened so the tendon can glide freely again. It's a quick, outpatient procedure.",
     },
     {
       nombre: "Ganglion cyst",
@@ -38,7 +38,7 @@ export const wristAndHandPain: Padecimiento = {
       comoSeSiente:
         "A soft lump that changes size and sometimes disappears on its own. It's usually painless and doesn't affect how your hand works. When it grows, it can be uncomfortable when leaning on the wrist or get in the way of certain movements.",
       comoSeTrata:
-        "If it isn't growing or bothering you, we watch it. When it starts to grow, the solution is surgical: it's removed in a simple, outpatient procedure, and you go home the same day. And no — it isn't cured by hitting it with a book, as the old myth goes.",
+        "If it isn't growing or bothering you, we watch it. When it starts to grow, the solution is surgical: it's removed in a simple, outpatient procedure. And no — it isn't cured by hitting it with a book, as the old myth goes.",
     },
   ],
   sintomas: [
@@ -71,14 +71,14 @@ export const wristAndHandPain: Padecimiento = {
     {
       titulo: "Hand surgery",
       texto:
-        "When the problem limits your life and rehabilitation hasn't worked. Releasing the tunnel, opening the pulley of a catching finger, removing a growing cyst. All three are short, outpatient procedures with quick recovery — and highly predictable results.",
+        "When the problem limits your life and rehabilitation hasn't worked. Releasing the tunnel, opening the pulley of a catching finger, removing a growing cyst. All three are short, outpatient procedures.",
     },
   ],
   citaDoctor:
-    "The hand warns you long before it's damaged. We start with rehabilitation — and when that's no longer enough, hand surgery solves in one morning what you've been putting up with for years.",
+    "The hand warns you long before it's damaged. We start with rehabilitation — and when that's no longer enough, hand surgery can be the next step.",
   comoLoTrato: [
     "With the hand, the diagnosis is in the history and the examination: which fingers go numb, at what time of day, what movement triggers it, exactly where the lump sits. I rarely need more than that — and when I do, the electromyography tells me how much the nerve is suffering, which is the piece of information that decides the path.",
-    "Hand problems respond well to rehabilitation, and that's where we start. But when they genuinely begin to limit you and no longer settle, surgery is the right decision, not a last resort. And with the hand that's good news: these are short, outpatient procedures with predictable results. You go home the same day.",
+    "Hand problems respond well to rehabilitation, and that's where we start. But when they genuinely begin to limit you and no longer settle, surgery is the right decision, not a last resort. And with the hand that's good news: these are short, outpatient procedures.",
   ],
   faq: [
     {
@@ -89,12 +89,12 @@ export const wristAndHandPain: Padecimiento = {
     {
       pregunta: "I have a lump on my wrist — is it a tumor?",
       respuesta:
-        "No. A ganglion cyst is a sac of synovial fluid — the same lubricant your joints have inside — that leaks out and collects. It's benign and generally doesn't affect how your hand works. The point is to watch it: if it starts to grow, the solution is surgical, with a simple, outpatient procedure that resolves it for good. And no, it isn't cured by hitting it with a book, as the myth goes.",
+        "No. A ganglion cyst is a sac of synovial fluid — the same lubricant your joints have inside — that leaks out and collects. It's benign and generally doesn't affect how your hand works. The point is to watch it: if it starts to grow, the solution is surgical, with a simple, outpatient procedure. And no, it isn't cured by hitting it with a book, as the myth goes.",
     },
     {
       pregunta: "Why does my finger catch?",
       respuesta:
-        "It's trigger finger: the tendon that bends your finger thickens and no longer glides smoothly through its pulley, so it catches and snaps. It's more common in people with diabetes and in hands that work with force. Physical therapy can be tried, but if there's no improvement, surgical release is the best option: a quick, outpatient procedure that opens the pulley and restores normal movement.",
+        "It's trigger finger: the tendon that bends your finger thickens and no longer glides smoothly through its pulley, so it catches and snaps. It's more common in people with diabetes and in hands that work with force. Physical therapy can be tried, but if there's no improvement, surgical release is the best option: a quick, outpatient procedure that opens the pulley so the tendon can glide again.",
     },
   ],
   testZone: "muneca",

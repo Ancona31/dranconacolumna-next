@@ -21,16 +21,16 @@ const CONTACT_ES: ContactContent = {
       absolute: "Contacto y consultorios en Mérida y Umán | Dr. Angel Ancona",
     },
     description:
-      "Consulta con cita previa con el Dr. Angel Ancona, ortopedista y cirujano de columna. Sedes en Mérida (mañanas) y Umán (tardes). Escríbeme por WhatsApp para agendar tu espacio.",
+      "Consulta con cita previa con el Dr. Angel Ancona, ortopedista y cirujano de columna. Sedes en Mérida (mañanas) y Umán (tardes). Escríbenos por WhatsApp para agendar tu espacio.",
   },
   hero: {
     eyebrow: "Contacto",
     h1: "Agenda tu consulta",
-    text: "Atiendo con cita previa en dos sedes: Prostasur (Mérida, García Ginerés) los martes y jueves por la mañana, y Clínica Celus en Umán por las tardes. Los espacios de consulta son limitados y se agendan con anticipación — escríbeme por WhatsApp y te comparto la próxima disponibilidad.",
+    text: "Atiendo con cita previa en dos sedes: Prostasur (Mérida, García Ginerés) los martes y jueves por la mañana, y Clínica Celus en Umán por las tardes. Los espacios de consulta son limitados y se agendan con anticipación — escríbenos por WhatsApp y te compartimos la próxima disponibilidad.",
   },
   cta: {
     button: "Agendar por WhatsApp",
-    sub: "Respondo personalmente para coordinar tu cita.",
+    sub: "Estamos atentos para atenderte con gusto y coordinar tu cita.",
   },
   closing:
     "Para urgencias, acude al servicio de urgencias más cercano. Este sitio no atiende emergencias.",
@@ -48,11 +48,11 @@ const CONTACT_EN: ContactContent = {
   hero: {
     eyebrow: "Contact",
     h1: "Book your consultation",
-    text: "I see patients by appointment at two locations: Prostasur (García Ginerés, Mérida) on Tuesday and Thursday mornings, and Clínica Celus in Umán in the afternoons. Appointments are limited and fill up well in advance — message me on WhatsApp and I'll send you the next available time.",
+    text: "I see patients by appointment at two locations: Prostasur (García Ginerés, Mérida) on Tuesday and Thursday mornings, and Clínica Celus in Umán in the afternoons. Appointments are limited and fill up well in advance — message us on WhatsApp and we'll send you the next available time.",
   },
   cta: {
     button: "Book via WhatsApp",
-    sub: "I answer personally to set up your appointment.",
+    sub: "We're here and happy to help you set up your appointment.",
   },
   closing:
     "If this is a medical emergency, call 911 or go to your nearest emergency room. This site is not for emergencies.",

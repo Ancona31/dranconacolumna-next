@@ -20,7 +20,7 @@ export const elbowPain: Padecimiento = {
       comoSeSiente:
         "Pain on the outside of the elbow when gripping, shaking hands, opening a door or lifting a cup. It travels down the forearm and worsens with use. Many people notice it first as weakness: you drop things.",
       comoSeTrata:
-        "First, change the movement causing it and rest the tendon to settle the inflammation. But rest doesn't cure it: to regain strength and function, the tendon needs to be loaded again, progressively and in controlled doses — that's the key to physical therapy done right, and the reason 'I rested for a month and it came back' is the most repeated story in my clinic. If pain doesn't settle, a targeted injection lets rehabilitation move forward. In the few cases that don't respond, surgical release of the damaged tendon is short and recovery is quick.",
+        "First, change the movement causing it and rest the tendon to settle the inflammation. But rest doesn't cure it: to regain strength and function, the tendon needs to be loaded again, progressively and in controlled doses — that's the key to physical therapy done right, and the reason 'I rested for a month and it came back' is the most repeated story in my clinic. If pain doesn't settle, a targeted injection lets rehabilitation move forward. In the few cases that don't respond, surgical release of the damaged tendon is an option.",
     },
     {
       nombre: 'Medial epicondylitis — "golfer\'s elbow"',
@@ -69,7 +69,7 @@ export const elbowPain: Padecimiento = {
     {
       titulo: "Surgery",
       texto:
-        "Reserved for the few cases that don't respond after complete treatment: release of the diseased tendon in epicondylitis, or removal of the bursa when it becomes chronic or infected. These are short procedures with a quick recovery.",
+        "Reserved for the few cases that don't respond after complete treatment: release of the diseased tendon in epicondylitis, or removal of the bursa when it becomes chronic or infected. These are short procedures.",
     },
   ],
   citaDoctor:

@@ -28,10 +28,10 @@ export default function Footer({ strings }: { strings: UiStrings }) {
   const [emailUser, emailDomain] = CONTACT_EMAIL.split("@");
 
   return (
-    // Azul más profundo que primary y un filete claro arriba: el footer ya no
-    // se funde con el bloque CTA azul con el que terminan casi todas las
-    // páginas.
-    <footer className="border-t border-white/10 bg-primary-deep text-white/90">
+    // La greca separa el footer del bloque CTA azul con el que terminan casi
+    // todas las páginas.
+    <footer className="bg-primary text-white/90">
+      <div className="greca-pie" aria-hidden="true" />
       {/* Zona segura: con muesca en horizontal, el contenido se alinea con el
           header en vez de quedar bajo la muesca. */}
       <div className="mx-auto max-w-6xl pb-8 pt-12 pl-[max(1rem,env(safe-area-inset-left))] pr-[max(1rem,env(safe-area-inset-right))] md:pt-14">
@@ -40,15 +40,13 @@ export default function Footer({ strings }: { strings: UiStrings }) {
             ancho natural (el correo cabe entero) y la marca cede el resto. */}
         <div className="grid gap-10 md:grid-cols-[minmax(0,1fr)_auto_auto] md:gap-10 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,0.8fr)_minmax(0,1fr)] lg:gap-12">
           <div className="font-body text-sm text-white/80">
-            <span className="inline-flex rounded-full bg-[var(--color-background)] p-1.5">
-              <Image
-                src="/logo.png"
-                alt={f.logoAlt}
-                width={527}
-                height={512}
-                className="h-12 w-auto"
-              />
-            </span>
+            <Image
+              src="/logo-claro.png"
+              alt={f.logoAlt}
+              width={420}
+              height={170}
+              className="h-20 w-auto"
+            />
             <p className="mt-4 font-heading text-base font-semibold text-white">
               {DOCTOR_FULL_NAME}
             </p>

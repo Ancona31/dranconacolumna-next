@@ -31,12 +31,12 @@ export const herniaDeDisco: Padecimiento = {
     {
       titulo: "Tratamiento conservador",
       texto:
-        "Medicamento, fisioterapia dirigida y ajustes de actividad. La mayoría de las hernias mejoran así en 6 a 12 semanas — el disco puede incluso reabsorber parte del fragmento con el tiempo.",
+        "Medicamento, fisioterapia dirigida y ajustes de actividad. La mayoría de las hernias mejoran así — el disco puede incluso reabsorber parte del fragmento con el tiempo.",
     },
     {
       titulo: "Bloqueos e infiltraciones",
       texto:
-        "Si el dolor persiste, podemos calmar el nervio directamente con una infiltración guiada, sin operar. Alivia el dolor y da tiempo a que el cuerpo haga su parte.",
+        "Si el dolor persiste, podemos calmar el nervio directamente con una infiltración guiada, sin operar. Puede aliviar el dolor y dar tiempo a que el cuerpo haga su parte.",
     },
     {
       titulo: "Cirugía de mínima invasión",
@@ -45,10 +45,10 @@ export const herniaDeDisco: Padecimiento = {
     },
   ],
   citaDoctor:
-    "Primero agotamos lo conservador, porque muchas hernias mejoran así. Pero cuando la cirugía es lo que tu caso necesita, mi alta especialidad en mínima invasión te pone de pie el mismo día — y de vuelta a tu vida en semanas, no en meses.",
+    "Primero agotamos lo conservador, porque muchas hernias mejoran así. Pero cuando la cirugía es lo que tu caso necesita, me enfoco en procedimientos de mínima invasión, como la endoscopia, cuando es posible.",
   comoLoTrato: [
     "Mi primera tarea es confirmar que tu dolor de verdad viene de una hernia — no todo dolor que baja a la pierna lo es. Eso se resuelve con exploración física y, cuando el caso lo amerita, una resonancia.",
-    "Si es hernia, empezamos por lo conservador: en mi consulta, operar es la excepción. Y cuando la cirugía sí es lo indicado, mi alta especialidad me permite ofrecerte técnicas de mínima invasión: incisiones milimétricas, alta el mismo día o en 24 horas en la mayoría de los casos, y de regreso a tu vida en semanas, no meses.",
+    "Si es hernia, empezamos por lo conservador: en mi consulta, operar es la excepción. Y cuando la cirugía sí es lo indicado, mi alta especialidad me permite ofrecerte técnicas de mínima invasión: incisiones milimétricas, buscando que vuelvas a tu vida lo antes posible.",
   ],
   faq: [
     {
@@ -64,7 +64,7 @@ export const herniaDeDisco: Padecimiento = {
     {
       pregunta: "Si me operan, ¿cuánto tarda la recuperación?",
       respuesta:
-        "Con técnica endoscópica, la mayoría de mis pacientes camina el mismo día, se va a casa en 24 horas y retoma actividades ligeras en 2 a 4 semanas. Cada caso tiene su ritmo — te entrego un plan claro y revisiones programadas.",
+        "Cada caso tiene su ritmo. Buscamos que vuelvas a tu vida lo antes posible; los tiempos de tu caso los platicamos en consulta. Te entrego un plan claro y revisiones programadas.",
     },
   ],
   testZone: "espalda-baja",

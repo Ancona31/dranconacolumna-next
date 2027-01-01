@@ -231,7 +231,7 @@ export const espaldaBajaContentEs: TestContent = {
     ],
     moderada: [
       "Tu resultado indica que el dolor lumbar ya está interfiriendo con actividades básicas de tu día. Este patrón puede corresponder a varios orígenes — muscular, discal o articular — y distinguirlos requiere exploración física y, en algunos casos, estudios de imagen.",
-      "Identificar la causa a tiempo evita que el problema se vuelva crónico. Una valoración te dará un diagnóstico con nombre y apellido, y un plan concreto.",
+      "Identificar la causa a tiempo puede ayudar a evitar que el problema se vuelva crónico. Una valoración te dará un diagnóstico con nombre y apellido, y un plan concreto.",
     ],
     severa: [
       "Tu puntaje refleja una limitación importante: tu espalda está condicionando gran parte de tu vida diaria. Un cuadro con este impacto necesita diagnóstico preciso pronto para no seguir perdiendo función.",

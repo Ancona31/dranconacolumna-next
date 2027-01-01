@@ -36,12 +36,12 @@ export const dolorDeRodilla: Padecimiento = {
     {
       titulo: "Infiltraciones y viscosuplementación",
       texto:
-        "Para la artrosis y las inflamaciones que no ceden: desde infiltraciones antiinflamatorias hasta ácido hialurónico que mejora la lubricación articular. Compran función y tiempo con mínima invasión.",
+        "Para la artrosis y las inflamaciones que no ceden: desde infiltraciones antiinflamatorias hasta ácido hialurónico que mejora la lubricación articular. Pueden ayudarte a ganar función y tiempo con mínima invasión.",
     },
     {
       titulo: "Artroscopia o cirugía",
       texto:
-        "Para lesiones mecánicas que lo ameritan — meniscos que se traban, ligamentos rotos en pacientes activos — la artroscopia repara por incisiones pequeñas. Y cuando el desgaste ya consumió la articulación, la prótesis devuelve la vida que el dolor quitó — pero es el último escalón, no el primero.",
+        "Para lesiones mecánicas que lo ameritan — meniscos que se traban, ligamentos rotos en pacientes activos — la artroscopia repara por incisiones pequeñas. Y cuando el desgaste ya consumió la articulación, la prótesis es una opción — pero es el último escalón, no el primero.",
     },
   ],
   citaDoctor:
@@ -54,7 +54,7 @@ export const dolorDeRodilla: Padecimiento = {
     {
       pregunta: "¿El desgaste de rodilla se cura?",
       respuesta:
-        "El cartílago perdido no se regenera — eso es honesto decirlo. Pero 'no se cura' no significa 'no se trata': músculo fuerte, peso controlado, infiltraciones bien indicadas y ajustes de actividad cambian radicalmente el dolor y la función por años. La artrosis se gestiona, y bien gestionada, se vive bien.",
+        "El cartílago perdido no se regenera — eso es honesto decirlo. Pero 'no se cura' no significa 'no se trata': músculo fuerte, peso controlado, infiltraciones bien indicadas y ajustes de actividad pueden ayudar a controlar el dolor y a conservar la función. La artrosis se gestiona.",
     },
     {
       pregunta: "¿Toda ruptura de menisco se opera?",

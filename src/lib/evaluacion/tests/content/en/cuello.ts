@@ -52,7 +52,7 @@ export const cuelloContentEn: TestContent = {
     },
     amarillo: {
       dolor:
-        "Your pain is mild in intensity{ej}. Addressing it now keeps it from escalating.",
+        "Your pain is mild in intensity{ej}. Addressing it now can help keep it from escalating.",
       actividades:
         "Your activities are starting to feel it{ej}. It's an early signal.",
       bienestar: "Your well-being is starting to pay the price{ej}.",
@@ -164,7 +164,7 @@ export const cuelloContentEn: TestContent = {
     ],
     moderada: [
       "Your result shows that your neck problem is already weighing on your everyday life. This pattern can come from muscle, from the joints, or from a pinched nerve — telling them apart takes a focused physical exam and, in some cases, a scan.",
-      "Finding the cause early keeps it from becoming chronic. A consultation will give the problem a name — and give you a real plan.",
+      "Finding the cause early can help keep it from becoming chronic. A consultation will give the problem a name — and give you a real plan.",
     ],
     severa: [
       "Your result reflects a significant impact: your neck problem is running your pain, your activities, and your well-being. A picture like this needs a precise diagnosis soon.",

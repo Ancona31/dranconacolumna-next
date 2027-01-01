@@ -2,7 +2,6 @@
 
 import Link from "next/link";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
-import { preload } from "react-dom";
 import type { Locale } from "@/lib/i18n/types";
 
 /**
@@ -11,6 +10,7 @@ import type { Locale } from "@/lib/i18n/types";
  * (Ken Burns). Sin marco: los bordes se desvanecen hacia el fondo del hero con
  * una máscara radial.
  *
+ * - En celular se abre con la toma lumbar (ver PHONE_SWAP).
  * - La toma 1 se pinta visible desde el HTML del servidor (el hero queda
  *   completo antes de hidratar) y es la candidata a LCP: se precarga.
  * - Las tomas 2–6 se montan hasta que la página cargó y el navegador está
@@ -29,9 +29,9 @@ const BASE = "/img/skeleton/hero-slides";
 const srcSetFor = (name: string, ext: "avif" | "webp" = "avif") =>
   `${BASE}/${name}-700.${ext} 700w, ${BASE}/${name}-1000.${ext} 1000w`;
 
-// Mismo ancho que la caja: 82 % del contenedor (máx. 382 px) en celular y
-// media columna (máx. 491 px) desde md.
-const SIZES = "(min-width: 768px) min(491px, 50vw), min(382px, 82vw)";
+// Mismo ancho que la caja: 86 % del contenedor (máx. 400 px) en celular y
+// media columna (máx. 600 px) desde md.
+const SIZES = "(min-width: 768px) min(600px, 50vw), min(400px, 86vw)";
 
 // Cada toma: [escala, x %, y %] al inicio y al final de su zoom lento. Todas
 // ACERCAN (1.0 → 1.06) con paneo propio: si una se alejara mientras la otra
@@ -45,6 +45,14 @@ const SHOTS: readonly { name: string; from: Pose; to: Pose }[] = [
   { name: "5_mano_muneca", from: [1.0, -1, 0], to: [1.06, 1, -1] },
   { name: "6_rodilla", from: [1.0, 0, 2], to: [1.06, 0, 0] },
 ];
+/**
+ * En celular el pase abre con la zona lumbar (la especialidad, y se entiende
+ * en chico) y la toma del tórax ocupa su lugar: se intercambian las tomas 1 y
+ * 4. Se resuelve con <source media>, así cada pantalla baja solo la suya.
+ */
+const PHONE_MQ = "(max-width: 767px)";
+const WIDE_MQ = "(min-width: 768px)";
+const PHONE_SWAP: Readonly<Record<number, number>> = { 0: 3, 3: 0 };
 const HOLD = 7000; // tiempo que cada toma es la protagonista (decisión D2)
 const FADE = 1200; // disolvencia; misma duración que duration-[1200ms]
 const KEN_BURNS = HOLD + FADE; // el zoom dura también el fundido de salida
@@ -90,15 +98,6 @@ export default function HeroSkeletonArt({
   ariaLabel: string;
   locale: Locale;
 }) {
-  // Precarga de la toma 1: React la sube al <head> durante el SSR.
-  preload(`${BASE}/${SHOTS[0].name}-700.avif`, {
-    as: "image",
-    type: "image/avif",
-    imageSrcSet: srcSetFor(SHOTS[0].name),
-    imageSizes: SIZES,
-    fetchPriority: "high",
-  });
-
   const reduce = useSyncExternalStore(subscribeReduce, getReduce, getFalse);
   const lite = useSyncExternalStore(subscribeLite, getLite, getFalse);
   // Toma 1 fija: sin zoom, sin cambios y sin botón.
@@ -264,8 +263,25 @@ export default function HeroSkeletonArt({
   return (
     <div
       ref={wrapRef}
-      className="group relative w-[82%] max-w-[382px] md:w-full md:max-w-[491px]"
+      className="group relative w-[86%] max-w-[400px] md:w-full md:max-w-[600px]"
     >
+      {/* Precarga de la primera toma (candidata a LCP), una por ancho de
+          pantalla: React las sube al <head> durante el SSR. */}
+      {[
+        { media: PHONE_MQ, name: SHOTS[PHONE_SWAP[0]].name },
+        { media: WIDE_MQ, name: SHOTS[0].name },
+      ].map(({ media, name }) => (
+        <link
+          key={media}
+          rel="preload"
+          as="image"
+          type="image/avif"
+          media={media}
+          imageSrcSet={srcSetFor(name)}
+          imageSizes={SIZES}
+          fetchPriority="high"
+        />
+      ))}
       <Link
         href={href}
         aria-label={ariaLabel}
@@ -280,11 +296,28 @@ export default function HeroSkeletonArt({
           {SHOTS.map((shot, i) => {
             if (i > 0 && (still || !restReady)) return null;
             const first = i === 0;
+            const phoneShot = SHOTS[PHONE_SWAP[i]];
             return (
               // <picture> nativo: AVIF ya optimizados a mano (el optimizador de
               // Next los re-codificaría), con WebP para navegadores sin AVIF
               // (p. ej. iOS 15). Ancho/alto fijos: sin CLS.
               <picture key={shot.name}>
+                {phoneShot && (
+                  <>
+                    <source
+                      media={PHONE_MQ}
+                      type="image/avif"
+                      srcSet={srcSetFor(phoneShot.name)}
+                      sizes={SIZES}
+                    />
+                    <source
+                      media={PHONE_MQ}
+                      type="image/webp"
+                      srcSet={srcSetFor(phoneShot.name, "webp")}
+                      sizes={SIZES}
+                    />
+                  </>
+                )}
                 <source
                   type="image/avif"
                   srcSet={srcSetFor(shot.name)}
@@ -340,7 +373,7 @@ export default function HeroSkeletonArt({
           onClick={() => setUserPaused((p) => !p)}
           aria-label={userPaused ? t.play : t.pause}
           title={userPaused ? t.play : t.pause}
-          className={`absolute bottom-[6%] right-[8%] z-10 inline-flex size-11 scroll-mb-[calc(5.5rem+env(safe-area-inset-bottom))] items-center justify-center rounded-full bg-primary-soft/95 text-primary ring-1 ring-primary/25 transition-opacity duration-150 ease-out hover:bg-primary-soft focus-visible:opacity-100 group-hover:opacity-100 pointer-coarse:opacity-100 motion-reduce:hidden md:scroll-mb-4 ${
+          className={`absolute bottom-[6%] right-[8%] z-10 inline-flex size-11 scroll-mb-[calc(5.5rem+env(safe-area-inset-bottom))] items-center justify-center rounded-full bg-white/95 text-primary ring-1 ring-primary/25 transition-opacity duration-150 ease-out hover:bg-white focus-visible:opacity-100 group-hover:opacity-100 pointer-coarse:opacity-100 motion-reduce:hidden md:scroll-mb-4 ${
             userPaused ? "opacity-100" : "opacity-0"
           }`}
         >

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import type { Locale } from "../types";
-import type { ConditionSlug } from "@/lib/conditions";
-import { CERTIFICACION } from "@/lib/config";
+import { CERTIFICACION, GOOGLE_REVIEWS_COUNT } from "@/lib/config";
+import { CONDITIONS, type ConditionSlug } from "@/lib/conditions";
 
 /**
  * Contenido de la home por locale. Cada componente de la home lee su sección
@@ -17,6 +17,8 @@ interface ConditionCopy {
 export interface HomeContent {
   metadata: { title: Metadata["title"]; description: string };
   hero: {
+    /** Especialidad y ciudad, arriba del título. */
+    eyebrow: string;
     h1: string;
     sub: string;
     cta: string;
@@ -25,7 +27,7 @@ export interface HomeContent {
     figureAria: string;
   };
   trust: {
-    rating: string;
+    specialty: string;
     surgeries: string;
     cedulaProf: string;
     cedulaEsp: string;
@@ -38,9 +40,16 @@ export interface HomeContent {
     h2: string;
     stepLabel: string;
     steps: { title: string; text: string }[];
+    cta: string;
   };
+  /** Sección de la alta especialidad; su párrafo es differentiators.cards[0]. */
+  spine: {
+    h2: string;
+    /** Nombre accesible de la greca que se vuelve columna. */
+    grecaAlt: string;
+  };
+  /** [0] cirugía de columna · [1] ortopedia · [2] atención personal. */
   differentiators: {
-    eyebrow: string;
     cards: { title: string; text: string; linkLabel?: string }[];
     /** alt de cada imagen de tarjeta, en el mismo orden que las tarjetas. */
     imageAlts: string[];
@@ -56,6 +65,8 @@ export interface HomeContent {
     groupOrtho: string;
     ctaCard: string;
     ctaMobile: string;
+    /** Celular: abre la lista completa. */
+    showAll: string;
     /** Botón de pausa del escenario 3D (WCAG 2.2.2): nombre fijo + aria-pressed. */
     pause3d: string;
     /** Tooltip del mismo botón cuando está en pausa. */
@@ -64,10 +75,11 @@ export interface HomeContent {
   };
   about: { text: string; cta: string; imageAlt: string };
   reviews: {
-    eyebrow: string;
     h2: string;
+    /** Encabezado del recuadro con el aspecto de la ficha de Google. */
+    widgetTitle: string;
     ratingNumber: string;
-    ratingCaption: string;
+    count: string;
     cardLabel: string;
     readMore: string;
     readLess: string;
@@ -85,7 +97,6 @@ export interface HomeContent {
   insurance: {
     eyebrow: string;
     h2: string;
-    sub: string;
     /** Texto del botón de WhatsApp bajo los logos. */
     waCta: string;
     /** Mensaje precargado del CTA de seguros (al WhatsApp personal). */
@@ -104,15 +115,16 @@ const HOME_ES: HomeContent = {
       "Ortopedista y traumatólogo en Mérida y Umán. Alta especialidad en cirugía de columna y técnicas de mínima invasión. Haz una evaluación gratuita de tu dolor y agenda tu valoración.",
   },
   hero: {
+    eyebrow: "Cirujano de columna en Mérida y Umán",
     h1: "¿Dónde te duele?",
-    sub: "Haz una evaluación clínica gratuita y recibe un reporte explicado en minutos.",
+    sub: "Elige la zona y recibe en minutos un reporte explicado. Gratis, en línea y sin registro.",
     cta: "Comenzar mi evaluación",
-    note: "Evaluación diseñada por el Dr. Angel Ancona — ortopedista y traumatólogo, especialista en cirugía de columna.",
-    whatsappLink: "Prefiero agendar directamente",
+    note: "Evaluación diseñada por el Dr. Ángel Ancona.",
+    whatsappLink: "Agendar cita",
     figureAria: "Comenzar mi evaluación",
   },
   trust: {
-    rating: "5.0 en Google",
+    specialty: "Alta especialidad en columna",
     surgeries: "+200 cirugías de columna",
     cedulaProf: "Céd. Prof.",
     cedulaEsp: "Céd. Esp.",
@@ -120,7 +132,7 @@ const HOME_ES: HomeContent = {
     certificationShort: "Certificado por el CMOT",
   },
   howItWorks: {
-    h2: "Cómo funciona",
+    h2: "Cómo funciona la evaluación",
     stepLabel: "Paso",
     steps: [
       {
@@ -136,13 +148,18 @@ const HOME_ES: HomeContent = {
         text: "En lenguaje claro, al momento, con el siguiente paso recomendado.",
       },
     ],
+    cta: "Comenzar mi evaluación",
+  },
+  spine: {
+    h2: "Cirugía de columna, mi alta especialidad",
+    grecaAlt:
+      "Greca maya de piedra cuya escalera de cuadros baja y se vuelve una columna vertebral",
   },
   differentiators: {
-    eyebrow: "Por qué conmigo",
     cards: [
       {
         title: "Alta especialidad en cirugía de columna",
-        text: "No todos los ortopedistas operan columna. Cursé una alta especialidad dedicada exclusivamente a ella, y cuando el caso lo permite uso técnicas de mínima invasión: incisiones más pequeñas que, en casos indicados, pueden permitir menos dolor y una recuperación más rápida.",
+        text: "Cursé una alta especialidad dedicada exclusivamente a la columna. Me enfoco en procedimientos de mínima invasión, como la endoscopia, cuando tu caso lo permite. El plan lo decidimos juntos en consulta.",
         linkLabel: "Conocer más",
       },
       {
@@ -152,7 +169,7 @@ const HOME_ES: HomeContent = {
       },
       {
         title: "Atención personal, de inicio a fin",
-        text: "Te atiendo yo en la valoración, en el quirófano y en cada revisión — no un equipo rotativo. Mi WhatsApp responde, porque las urgencias no esperan.",
+        text: "Te atiendo yo en la valoración, en el quirófano y en cada revisión — no un equipo rotativo. Y para tu cita, por WhatsApp estamos atentos para atenderte con gusto.",
       },
     ],
     imageAlts: [
@@ -172,6 +189,7 @@ const HOME_ES: HomeContent = {
     groupOrtho: "Ortopedia y traumatología",
     ctaCard: "¿No encuentras tu dolor? Haz la evaluación gratuita",
     ctaMobile: "¿No encuentras tu dolor? Haz la evaluación gratuita →",
+    showAll: `Ver los ${CONDITIONS.length} padecimientos`,
     pause3d: "Pausar la animación del esqueleto",
     resume3d: "Reanudar la animación del esqueleto",
     items: {
@@ -218,17 +236,17 @@ const HOME_ES: HomeContent = {
   about: {
     text: "Ortopedista y traumatólogo con alta especialidad en cirugía de columna. Atiendo todo el aparato musculoesquelético — de una fractura a una cirugía compleja de columna — con las técnicas menos invasivas disponibles, personalmente y en cada etapa: desde la primera consulta hasta tu recuperación.",
     cta: "Conóceme",
-    imageAlt: "Retrato profesional del Dr. Angel Ancona",
+    imageAlt: "Retrato profesional del Dr. Ángel Ancona",
   },
   reviews: {
-    eyebrow: "Opiniones en Google",
     h2: "Lo que dicen mis pacientes",
+    widgetTitle: "Opiniones en Google",
     ratingNumber: "5.0",
-    ratingCaption: "opiniones verificadas en Google",
+    count: `${GOOGLE_REVIEWS_COUNT} opiniones`,
     cardLabel: "Opinión en Google",
-    readMore: "Leer más",
+    readMore: "Más",
     readLess: "Leer menos",
-    seeAll: "Ver todas las opiniones en Google →",
+    seeAll: "Ver todas en Google",
     starsAria: "5 de 5 estrellas",
     prevAria: "Opinión anterior",
     nextAria: "Opinión siguiente",
@@ -239,8 +257,7 @@ const HOME_ES: HomeContent = {
   insurance: {
     eyebrow: "Cobertura",
     h2: "Trabajo con tu Seguro de Gastos Médicos Mayores",
-    sub: "¿Tienes seguro de gastos médicos? Te ayudo con el trámite.",
-    waCta: "¿Tienes seguro de gastos médicos? Te ayudamos con el trámite",
+    waCta: "Preguntar por mi seguro",
     waMessage:
       "Hola Dr. Ancona, tengo seguro de gastos médicos y quiero información para agendar una valoración",
   },
@@ -260,15 +277,16 @@ const HOME_EN: HomeContent = {
       "Orthopedic surgeon in Mérida and Umán, Mexico. Fellowship-trained spine surgeon specializing in minimally invasive techniques. Take a free pain assessment and book your consultation.",
   },
   hero: {
+    eyebrow: "Spine surgeon in Mérida and Umán, Mexico",
     h1: "Where does it hurt?",
-    sub: "Take a free clinical assessment and get a clear, easy-to-understand report in minutes.",
+    sub: "Choose the area and get a clear, explained report in minutes. Free, online, no sign-up.",
     cta: "Start my assessment",
-    note: "Assessment designed by Dr. Angel Ancona — orthopedic surgeon, fellowship-trained in spine surgery.",
-    whatsappLink: "I'd rather book directly",
+    note: "Assessment designed by Dr. Ángel Ancona.",
+    whatsappLink: "Book an appointment",
     figureAria: "Start my assessment",
   },
   trust: {
-    rating: "5.0 on Google",
+    specialty: "Fellowship-trained in spine surgery",
     surgeries: "200+ spine surgeries",
     cedulaProf: "Professional License",
     cedulaEsp: "Specialist License",
@@ -277,7 +295,7 @@ const HOME_EN: HomeContent = {
     certificationShort: "CMOT board certified",
   },
   howItWorks: {
-    h2: "How it works",
+    h2: "How the assessment works",
     stepLabel: "Step",
     steps: [
       {
@@ -293,13 +311,18 @@ const HOME_EN: HomeContent = {
         text: "In plain language, instantly, with a recommended next step.",
       },
     ],
+    cta: "Start my assessment",
+  },
+  spine: {
+    h2: "Spine surgery, my specialty",
+    grecaAlt:
+      "Carved stone Maya fretwork whose stepped squares descend and turn into a human spine",
   },
   differentiators: {
-    eyebrow: "Why me",
     cards: [
       {
         title: "Fellowship-trained spine surgeon",
-        text: "Not every orthopedic surgeon operates on the spine. I completed a fellowship dedicated exclusively to spine surgery, and when your case allows, I use minimally invasive techniques: smaller incisions that, in appropriate cases, may allow for less pain and a faster recovery.",
+        text: "I completed a fellowship dedicated exclusively to spine surgery. I focus on minimally invasive procedures, such as endoscopic surgery, when your case allows. We decide on the plan together at your consultation.",
         linkLabel: "Learn more",
       },
       {
@@ -309,7 +332,7 @@ const HOME_EN: HomeContent = {
       },
       {
         title: "Personal care, from start to finish",
-        text: "I see you myself at every step — consultation, operating room, and every follow-up. Not a rotating team. I answer my own WhatsApp, because urgent problems can't wait.",
+        text: "I see you myself at every step — consultation, operating room, and every follow-up. Not a rotating team. And for appointments, we're happy to help you on WhatsApp.",
       },
     ],
     imageAlts: [
@@ -331,6 +354,7 @@ const HOME_EN: HomeContent = {
     // ctaMobile = variante móvil de ancho completo, con la flecha en el texto.
     ctaCard: "Don't see your condition? Take the free assessment",
     ctaMobile: "Don't see your condition? Take the free assessment →",
+    showAll: `See all ${CONDITIONS.length} conditions`,
     pause3d: "Pause the skeleton animation",
     resume3d: "Resume the skeleton animation",
     items: {
@@ -377,17 +401,17 @@ const HOME_EN: HomeContent = {
   about: {
     text: "Orthopedic surgeon, fellowship-trained in spine surgery. I treat the entire musculoskeletal system — from a fracture to complex spine surgery — with the least invasive techniques available — and I'm with you personally at every stage, from your first consultation through recovery.",
     cta: "Meet Dr. Ancona",
-    imageAlt: "Professional portrait of Dr. Angel Ancona",
+    imageAlt: "Professional portrait of Dr. Ángel Ancona",
   },
   reviews: {
-    eyebrow: "Google reviews",
     h2: "What my patients say",
+    widgetTitle: "Google reviews",
     ratingNumber: "5.0",
-    ratingCaption: "verified Google reviews",
+    count: `${GOOGLE_REVIEWS_COUNT} reviews`,
     cardLabel: "Google review",
-    readMore: "Read more",
+    readMore: "More",
     readLess: "Read less",
-    seeAll: "See all reviews on Google →",
+    seeAll: "See all on Google",
     starsAria: "5 out of 5 stars",
     prevAria: "Previous review",
     nextAria: "Next review",
@@ -398,8 +422,7 @@ const HOME_EN: HomeContent = {
   insurance: {
     eyebrow: "Coverage",
     h2: "I work with private health insurance",
-    sub: "Have health insurance? I'll help you with the paperwork.",
-    waCta: "Have private medical insurance? We'll help with the paperwork",
+    waCta: "Ask about my insurance",
     waMessage:
       "Hello Dr. Ancona, I have private medical insurance and I'd like information to book a consultation",
   },

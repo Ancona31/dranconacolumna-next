@@ -11,7 +11,7 @@ export const spinalFractures: Padecimiento = {
   zonaChip: "Mid and lower back",
   definicion: [
     "A vertebra can break in two very different ways: from a strong impact — an accident, a fall from a height — or by compression in a bone weakened by osteoporosis, where it can take next to nothing: carrying a bag, a stumble, even a sneeze.",
-    "Osteoporosis fractures are the spine's silent epidemic: many get mistaken for 'ordinary back pain' and are diagnosed late. Catching them early changes everything — including the option of minimally invasive treatments that can bring relief within hours to a few days.",
+    "Osteoporosis fractures are the spine's silent epidemic: many get mistaken for 'ordinary back pain' and are diagnosed late. Catching them early changes everything — including the option of minimally invasive treatments.",
   ],
   sintomas: [
     "Sudden, intense back pain, with or without a clear injury",
@@ -32,12 +32,12 @@ export const spinalFractures: Padecimiento = {
     {
       titulo: "Conservative (non-surgical) treatment",
       texto:
-        "Many compression fractures are stable and heal on their own in 6 to 12 weeks. The plan: good pain control, a brace when needed, and early, supervised movement — prolonged strict bed rest works against you, not for you.",
+        "Many compression fractures are stable and heal on their own. The plan: good pain control, a brace when needed, and early, supervised movement — prolonged strict bed rest works against you, not for you.",
     },
     {
       titulo: "Kyphoplasty / vertebroplasty",
       texto:
-        "When the pain won't let up or keeps you from your daily life, bone cement stabilizes the vertebra from the inside, through a tiny incision. Most patients feel relief within hours to a few days — and go home the same day.",
+        "When the pain won't let up or keeps you from your daily life, bone cement stabilizes the vertebra from the inside, through a tiny incision.",
     },
     {
       titulo: "Surgery with instrumentation",
@@ -55,12 +55,12 @@ export const spinalFractures: Padecimiento = {
     {
       pregunta: "Will a spinal fracture put me in a wheelchair?",
       respuesta:
-        "No. The vast majority of vertebral fractures — especially osteoporosis compression fractures — are stable and don't touch the spinal cord or nerves. With the right treatment, getting back to your normal life is the rule, not the exception.",
+        "No. The vast majority of vertebral fractures — especially osteoporosis compression fractures — are stable and don't touch the spinal cord or nerves.",
     },
     {
       pregunta: "What exactly is this 'bone cement'?",
       respuesta:
-        "Kyphoplasty and vertebroplasty fill the fractured vertebra with medical-grade bone cement that stabilizes it from the inside. It's done through a tiny incision, is usually outpatient, and pain relief typically comes within hours to a few days. It's one of the most gratifying procedures in spine care.",
+        "Kyphoplasty and vertebroplasty fill the fractured vertebra with medical-grade bone cement that stabilizes it from the inside. It's done through a tiny incision and is usually outpatient.",
     },
     {
       pregunta: "How did I break a bone without a real injury?",

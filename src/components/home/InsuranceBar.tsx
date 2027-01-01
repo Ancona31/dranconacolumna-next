@@ -46,9 +46,6 @@ export default function InsuranceBar({ locale }: { locale: Locale }) {
           <h2 className="mt-2 font-heading text-3xl font-bold text-primary">
             {c.h2}
           </h2>
-          <p className="mx-auto mt-4 max-w-2xl font-body text-ink/70">
-            {c.sub}
-          </p>
         </div>
 
         {/* Una columna solo en anchos mínimos (zoom de texto al 200 % en un
@@ -83,13 +80,7 @@ export default function InsuranceBar({ locale }: { locale: Locale }) {
           <WhatsAppLink
             href={whatsappLink}
             section="aseguradoras"
-            // Texto largo: en celular baja a text-sm para quedar en dos
-            // renglones (a 16 px eran tres).
-            className={buttonClasses({
-              variant: "whatsapp",
-              size: "lg",
-              className: "max-sm:text-sm",
-            })}
+            className={buttonClasses({ variant: "whatsapp", size: "lg" })}
           >
             <WhatsAppIcon className="h-5 w-5 shrink-0 text-whatsapp" />
             {c.waCta}

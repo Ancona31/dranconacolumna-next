@@ -51,7 +51,7 @@ export const espaldaAltaContentEs: TestContent = {
     },
     amarillo: {
       dolor:
-        "Tu dolor es de intensidad leve{ej}. Atenderlo ahora evita que escale.",
+        "Tu dolor es de intensidad leve{ej}. Atenderlo ahora puede ayudar a que no escale.",
       actividades:
         "Tus actividades empiezan a resentirse{ej}. Es una señal temprana.",
       bienestar: "Tu bienestar empieza a pagar el precio{ej}.",

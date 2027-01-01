@@ -231,7 +231,7 @@ export const espaldaBajaContentEn: TestContent = {
     ],
     moderada: [
       "Your result shows that lower back pain is already interfering with basic activities of your day. This pattern can come from a few different places — muscle, disc, or joint — and telling them apart takes a physical exam and, in some cases, a scan.",
-      "Finding the cause early keeps the problem from becoming chronic. A consultation will give the problem a name — and give you a real plan.",
+      "Finding the cause early can help keep the problem from becoming chronic. A consultation will give the problem a name — and give you a real plan.",
     ],
     severa: [
       "Your score reflects a significant limitation: your back is running a large part of your daily life. An impact like this needs a precise diagnosis soon, so you don't keep losing function.",
