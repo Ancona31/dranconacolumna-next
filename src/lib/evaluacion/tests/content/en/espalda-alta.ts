@@ -51,7 +51,7 @@ export const espaldaAltaContentEn: TestContent = {
     },
     amarillo: {
       dolor:
-        "Your pain is mild in intensity{ej}. Addressing it now keeps it from escalating.",
+        "Your pain is mild in intensity{ej}. Addressing it now can help keep it from escalating.",
       actividades:
         "Your activities are starting to feel it{ej}. It's an early signal.",
       bienestar: "Your well-being is starting to pay the price{ej}.",

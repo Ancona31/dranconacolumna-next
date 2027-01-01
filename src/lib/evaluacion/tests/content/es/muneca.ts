@@ -176,7 +176,7 @@ export const munecaContentEs: TestContent = {
     ],
     moderada: [
       "Tu puntaje indica que la muñeca o la mano ya limitan actividades de tu día a día. Este patrón aparece en tendinitis, compresiones de nervio y secuelas de lesiones — distinguirlo requiere exploración dirigida.",
-      "Atenderlo a tiempo protege la función de tu mano. Una valoración te dará un diagnóstico con nombre y apellido, y un plan concreto.",
+      "Atenderlo a tiempo ayuda a proteger la función de tu mano. Una valoración te dará un diagnóstico con nombre y apellido, y un plan concreto.",
     ],
     severa: [
       "Tu puntaje refleja una limitación importante: tu mano está condicionando actividades esenciales. La mano no perdona los retrasos — un cuadro así necesita diagnóstico pronto.",

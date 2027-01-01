@@ -199,7 +199,7 @@ export const codoContentEn: TestContent = {
     ],
     moderada: [
       "Your score shows that your elbow is already interfering with your daily activities. This pattern shows up in tendinitis, overuse, and other elbow injuries — telling them apart takes a focused physical exam.",
-      "Treating it early keeps it from becoming chronic. A consultation will give the problem a name — and give you a real plan.",
+      "Treating it early can help keep it from becoming chronic. A consultation will give the problem a name — and give you a real plan.",
     ],
     severa: [
       "Your score reflects a significant limitation: your elbow is conditioning everything from eating to working. A picture with this impact needs a precise diagnosis soon.",

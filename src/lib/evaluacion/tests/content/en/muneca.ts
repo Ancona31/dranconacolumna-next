@@ -176,7 +176,7 @@ export const munecaContentEn: TestContent = {
     ],
     moderada: [
       "Your score shows that your wrist or hand is already limiting your daily activities. This pattern shows up in tendinitis, nerve compression, and injury after-effects — telling them apart takes a focused exam.",
-      "Treating it early protects your hand's function. A consultation will give the problem a name — and give you a real plan.",
+      "Treating it early helps protect your hand's function. A consultation will give the problem a name — and give you a real plan.",
     ],
     severa: [
       "Your score reflects a significant limitation: your hand is conditioning essential activities. The hand doesn't forgive delays — a picture like this needs a diagnosis soon.",

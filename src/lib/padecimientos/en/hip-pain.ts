@@ -41,7 +41,7 @@ export const hipPain: Padecimiento = {
     {
       titulo: "Surgery and hip replacement",
       texto:
-        "Hip replacement is one of the most successful surgeries in all of medicine — it transforms lives when the wear is advanced. But it's the last step, not a shortcut: you get there when the joint has given all it had to give.",
+        "Hip replacement is an option when the wear is advanced. But it's the last step, not a shortcut: you get there when the joint has given all it had to give.",
     },
   ],
   citaDoctor:
@@ -59,7 +59,7 @@ export const hipPain: Padecimiento = {
     {
       pregunta: "Do hip replacements wear out quickly?",
       respuesta:
-        "Today's implants last 20–25 years or more in most studies — far from the old '10 years' myth. In older patients it's usually the only hip surgery they'll ever need; in younger patients we plan it knowing it may need revision surgery someday — and even so, the years it gives you are usually worth it.",
+        "Today's implants last 20–25 years or more in most studies — far from the old '10 years' myth. In older patients it's usually the only hip surgery they'll ever need; in younger patients we plan it knowing it may need revision surgery someday.",
     },
     {
       pregunta: "Can I exercise with hip arthritis?",

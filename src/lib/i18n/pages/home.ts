@@ -45,8 +45,6 @@ export interface HomeContent {
   /** Sección de la alta especialidad; su párrafo es differentiators.cards[0]. */
   spine: {
     h2: string;
-    /** Resumen de una línea por técnica; el detalle vive en /cirugia-de-columna. */
-    techniques: { title: string; text: string }[];
     /** Nombre accesible de la greca que se vuelve columna. */
     grecaAlt: string;
   };
@@ -154,20 +152,6 @@ const HOME_ES: HomeContent = {
   },
   spine: {
     h2: "Cirugía de columna, mi alta especialidad",
-    techniques: [
-      {
-        title: "Microdiscectomía endoscópica",
-        text: "La hernia de disco se extrae con un endoscopio, por una incisión menor a un centímetro.",
-      },
-      {
-        title: "Instrumentación percutánea",
-        text: "Tornillos y barras a través de la piel, sin cortar los músculos de la espalda.",
-      },
-      {
-        title: "Cifoplastia y vertebroplastia",
-        text: "Cemento óseo para estabilizar fracturas vertebrales por compresión.",
-      },
-    ],
     grecaAlt:
       "Greca maya de piedra cuya escalera de cuadros baja y se vuelve una columna vertebral",
   },
@@ -175,7 +159,7 @@ const HOME_ES: HomeContent = {
     cards: [
       {
         title: "Alta especialidad en cirugía de columna",
-        text: "No todos los ortopedistas operan columna. Cursé una alta especialidad dedicada exclusivamente a ella, y cuando el caso lo permite uso técnicas de mínima invasión: incisiones más pequeñas que, en casos indicados, pueden permitir menos dolor y una recuperación más rápida.",
+        text: "Cursé una alta especialidad dedicada exclusivamente a la columna. Me enfoco en procedimientos de mínima invasión, como la endoscopia, cuando tu caso lo permite. El plan lo decidimos juntos en consulta.",
         linkLabel: "Conocer más",
       },
       {
@@ -331,20 +315,6 @@ const HOME_EN: HomeContent = {
   },
   spine: {
     h2: "Spine surgery, my specialty",
-    techniques: [
-      {
-        title: "Endoscopic microdiscectomy",
-        text: "The herniated disc is removed with an endoscope, through an incision under one centimeter.",
-      },
-      {
-        title: "Percutaneous instrumentation",
-        text: "Screws and rods placed through the skin, without cutting the back muscles.",
-      },
-      {
-        title: "Kyphoplasty and vertebroplasty",
-        text: "Bone cement to stabilize vertebral compression fractures.",
-      },
-    ],
     grecaAlt:
       "Carved stone Maya fretwork whose stepped squares descend and turn into a human spine",
   },
@@ -352,7 +322,7 @@ const HOME_EN: HomeContent = {
     cards: [
       {
         title: "Fellowship-trained spine surgeon",
-        text: "Not every orthopedic surgeon operates on the spine. I completed a fellowship dedicated exclusively to spine surgery, and when your case allows, I use minimally invasive techniques: smaller incisions that, in appropriate cases, may allow for less pain and a faster recovery.",
+        text: "I completed a fellowship dedicated exclusively to spine surgery. I focus on minimally invasive procedures, such as endoscopic surgery, when your case allows. We decide on the plan together at your consultation.",
         linkLabel: "Learn more",
       },
       {

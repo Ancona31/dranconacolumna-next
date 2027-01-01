@@ -36,12 +36,12 @@ export const kneePain: Padecimiento = {
     {
       titulo: "Injections and viscosupplementation (gel injections)",
       texto:
-        "For arthritis and inflammation that won't calm down: from anti-inflammatory injections to hyaluronic acid that improves the joint's lubrication. They buy you time and keep you moving, with minimal downside.",
+        "For arthritis and inflammation that won't calm down: from anti-inflammatory injections to hyaluronic acid that improves the joint's lubrication. They can help you gain time and keep moving, in a minimally invasive way.",
     },
     {
       titulo: "Arthroscopy or surgery",
       texto:
-        "For mechanical injuries that call for it — a meniscus that locks the knee, torn ligaments in active patients — arthroscopy repairs or reconstructs them through small incisions. And when the joint is truly worn out, a knee replacement gives back the life that pain took away — but it's the last step, not the first.",
+        "For mechanical injuries that call for it — a meniscus that locks the knee, torn ligaments in active patients — arthroscopy repairs or reconstructs them through small incisions. And when the joint is truly worn out, a knee replacement is an option — but it's the last step, not the first.",
     },
   ],
   citaDoctor:
@@ -54,7 +54,7 @@ export const kneePain: Padecimiento = {
     {
       pregunta: "Can knee arthritis be cured?",
       respuesta:
-        "Lost cartilage doesn't grow back — that's the honest answer. But 'no cure' doesn't mean 'no treatment': strong muscle, keeping your weight in check, well-chosen injections, and adjusting your activity can radically change your pain — and what you can do — for years. Arthritis is something you manage — and when you manage it well, life is good.",
+        "Lost cartilage doesn't grow back — that's the honest answer. But 'no cure' doesn't mean 'no treatment': strong muscle, keeping your weight in check, well-chosen injections, and adjusting your activity can help control your pain and preserve function. Arthritis is something you manage.",
     },
     {
       pregunta: "Does every meniscus tear need surgery?",

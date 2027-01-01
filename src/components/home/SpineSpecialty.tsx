@@ -50,14 +50,6 @@ export default function SpineSpecialty({ locale }: { locale: Locale }) {
           <p className="mt-4 font-body text-ink/80 md:text-[17px] md:leading-[1.6]">
             {card.text}
           </p>
-          <dl className="mt-5 flex flex-col gap-3 font-body">
-            {c.techniques.map((t) => (
-              <div key={t.title}>
-                <dt className="font-semibold text-primary">{t.title}</dt>
-                <dd className="text-[15px] text-ink/75">{t.text}</dd>
-              </div>
-            ))}
-          </dl>
           <div className="mt-6">
             <ButtonLink
               href={routeFor("/cirugia-de-columna", locale)}

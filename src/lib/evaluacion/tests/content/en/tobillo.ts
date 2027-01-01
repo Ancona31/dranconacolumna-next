@@ -207,12 +207,12 @@ export const tobilloContentEn: TestContent = {
 
   reportTexts: {
     leve: [
-      "Your ankle or foot is giving you a warning, but your walking is holding up overall. It's the best moment to identify the cause — your foot carries everything else, and problems caught early are corrected with simple measures.",
+      "Your ankle or foot is giving you a warning, but your walking is holding up overall. It's the best moment to identify the cause — your foot carries everything else, and problems caught early can often be corrected with simple measures.",
       "A consultation with a physical exam will tell you for certain what's causing it.",
     ],
     moderada: [
       "Your score shows that your ankle or foot is already limiting your walking and your activities in a significant way. This pattern shows up in sprain after-effects, tendinitis, and joint wear — telling them apart takes a physical exam and, sometimes, scans.",
-      "Treating it early prevents compensations that end up hurting your knee, hip, or back. A consultation will give the problem a name — and give you a real plan.",
+      "Treating it early can help prevent compensations that end up hurting your knee, hip, or back. A consultation will give the problem a name — and give you a real plan.",
     ],
     severa: [
       "Your score reflects a significant limitation: every step is conditioned. A foot that can't bear weight properly compromises everything above it — a picture like this needs a diagnosis soon.",

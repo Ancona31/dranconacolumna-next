@@ -161,7 +161,7 @@ export const hombroContentEn: TestContent = {
     ],
     moderada: [
       "Your score shows that your shoulder is already limiting your daily activities in a significant way. This pattern is common in rotator cuff injuries and shoulder inflammation — telling them apart takes a physical exam and, often, scans.",
-      "Catching it early keeps the limitation from progressing. A consultation will give the problem a name — and give you a real plan.",
+      "Catching it early can help keep the limitation from progressing. A consultation will give the problem a name — and give you a real plan.",
     ],
     severa: [
       "Your score reflects a significant limitation: your shoulder is conditioning everything from getting dressed to carrying. With this level of impact, putting off the diagnosis can cost you mobility that's hard to get back.",

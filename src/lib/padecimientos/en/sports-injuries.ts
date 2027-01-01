@@ -7,7 +7,7 @@ export const sportsInjuries: Padecimiento = {
   metaTitle:
     "Sports Injuries: Diagnosis & Return to Play | Dr. Angel Ancona · Mérida, Mexico",
   metaDescription:
-    "From a soccer player's sprain to a runner's tendinitis: precise diagnosis, treatment, and a return-to-play plan without setbacks. Get a free injury assessment.",
+    "From a soccer player's sprain to a runner's tendinitis: precise diagnosis, treatment, and a return-to-play plan. Get a free injury assessment.",
   definicion: [
     "Sports test every structure: muscles that tear during a sprint, ligaments that give way on a bad landing, tendons that get inflamed from repeated load, bones that fatigue from accumulated miles. Every sport has its own list of injuries — and every injury has its own treatment and its own timeline.",
     "The difference between a well-managed and a poorly managed sports injury doesn't show up in the first week — it shows up when you get hurt again. Going back too soon, or going back without treating the root cause, is the recipe for the injury that keeps coming back. My approach is to put an exact name on the injury and a realistic date on the return.",
@@ -36,7 +36,7 @@ export const sportsInjuries: Padecimiento = {
     {
       titulo: "Rehab with progressive loading",
       texto:
-        "Prolonged total rest weakens you; progressive, guided loading heals you. Physical therapy with measurable goals: range, strength, control — and only then, your sport's movements.",
+        "Prolonged total rest weakens you; progressive, guided loading is part of the treatment. Physical therapy with measurable goals: range, strength, control — and only then, your sport's movements.",
     },
     {
       titulo: "Surgery when the injury demands it",
@@ -54,7 +54,7 @@ export const sportsInjuries: Padecimiento = {
     {
       pregunta: "How long does a muscle tear take to heal?",
       respuesta:
-        "It depends on the grade: mild ones, 2 to 3 weeks; moderate, 4 to 8; complete tears may need surgery and months. Grading it with an exam — and ultrasound when needed — turns 'how long will this take?' from a guess into a plan.",
+        "It depends on the grade: mild ones take less time than moderate ones, and complete tears may need surgery. Grading it with an exam — and ultrasound when needed — turns 'how long will this take?' from a guess into a plan.",
     },
     {
       pregunta: "Can I train through pain?",

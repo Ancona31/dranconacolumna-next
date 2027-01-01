@@ -20,7 +20,7 @@ export const dolorDeMunecaYMano: Padecimiento = {
       comoSeSiente:
         "Hormigueo y adormecimiento de esos tres dedos que te despierta por la noche y te hace sacudir la mano para revivirla. Aparece al sostener el celular, el volante, un libro. Con el tiempo: torpeza para botones y monedas, y pérdida de fuerza del pulgar.",
       comoSeTrata:
-        "Férula nocturna y ajuste de actividades en cuadros recientes. Si persiste, la infiltración desinflama el túnel y de paso confirma el diagnóstico. Cuando el nervio ya muestra daño en la electromiografía, la liberación quirúrgica es lo indicado: una cirugía corta, ambulatoria, y de las más agradecidas que existen.",
+        "Férula nocturna y ajuste de actividades en cuadros recientes. Si persiste, la infiltración desinflama el túnel y de paso confirma el diagnóstico. Cuando el nervio ya muestra daño en la electromiografía, la liberación quirúrgica es lo indicado: una cirugía corta y ambulatoria.",
     },
     {
       nombre: "Dedo en gatillo",
@@ -29,7 +29,7 @@ export const dolorDeMunecaYMano: Padecimiento = {
       comoSeSiente:
         "El dedo se traba al cerrarlo y salta al estirarlo, a veces con un chasquido audible. Duele en la base del dedo, sobre todo por las mañanas. En casos avanzados, el dedo se queda bloqueado y hay que estirarlo con la otra mano.",
       comoSeTrata:
-        "Se puede intentar terapia física dirigida. Si no hay mejoría, la liberación quirúrgica es la mejor alternativa: se abre la polea, el tendón vuelve a correr libre, y el resultado es inmediato. Es una cirugía rápida y ambulatoria.",
+        "Se puede intentar terapia física dirigida. Si no hay mejoría, la liberación quirúrgica es la mejor alternativa: se abre la polea para que el tendón vuelva a correr libre. Es una cirugía rápida y ambulatoria.",
     },
     {
       nombre: "Quiste sinovial",
@@ -38,7 +38,7 @@ export const dolorDeMunecaYMano: Padecimiento = {
       comoSeSiente:
         "Una bolita blanda que cambia de tamaño, a veces desaparece sola. Suele ser indolora y no afecta la función de la mano. Cuando crece, puede molestar al apoyar la muñeca o estorbar en ciertos movimientos.",
       comoSeTrata:
-        "Si no crece ni molesta, se vigila. Cuando empieza a crecer, la resolución es quirúrgica: se extirpa en una cirugía sencilla y ambulatoria, y te vas a casa el mismo día. No se cura golpeándolo con un libro, como dice el mito.",
+        "Si no crece ni molesta, se vigila. Cuando empieza a crecer, la resolución es quirúrgica: se extirpa en una cirugía sencilla y ambulatoria. No se cura golpeándolo con un libro, como dice el mito.",
     },
   ],
   sintomas: [
@@ -71,14 +71,14 @@ export const dolorDeMunecaYMano: Padecimiento = {
     {
       titulo: "Cirugía de mano",
       texto:
-        "Cuando el problema limita tu vida y no cedió con rehabilitación. Liberar el túnel, abrir la polea del dedo que se atora, extirpar el quiste que crece. Las tres son cirugías cortas, ambulatorias, con recuperación rápida — y de resultados muy predecibles.",
+        "Cuando el problema limita tu vida y no cedió con rehabilitación. Liberar el túnel, abrir la polea del dedo que se atora, extirpar el quiste que crece. Las tres son cirugías cortas y ambulatorias.",
     },
   ],
   citaDoctor:
-    "La mano avisa mucho antes de dañarse. Empezamos por rehabilitar — y cuando eso ya no basta, la cirugía de mano resuelve en una mañana lo que llevabas años aguantando.",
+    "La mano avisa mucho antes de dañarse. Empezamos por rehabilitar — y cuando eso ya no basta, la cirugía de mano puede ser el siguiente paso.",
   comoLoTrato: [
     "Con la mano, el diagnóstico está en la historia y en las maniobras: qué dedos se duermen, a qué hora, qué gesto lo dispara, dónde está exactamente la bolita. Rara vez necesito más — y cuando sí, la electromiografía me dice cuánto está sufriendo el nervio, que es el dato que decide el camino.",
-    "Los problemas de mano responden bien a la rehabilitación, y ahí empezamos. Pero cuando empiezan a limitarte de verdad y ya no ceden, la cirugía es la decisión correcta, no el último recurso. Y en la mano eso es una buena noticia: son procedimientos cortos, ambulatorios, de resultados predecibles. Te vas a casa el mismo día.",
+    "Los problemas de mano responden bien a la rehabilitación, y ahí empezamos. Pero cuando empiezan a limitarte de verdad y ya no ceden, la cirugía es la decisión correcta, no el último recurso. Y en la mano eso es una buena noticia: son procedimientos cortos y ambulatorios.",
   ],
   faq: [
     {
@@ -89,12 +89,12 @@ export const dolorDeMunecaYMano: Padecimiento = {
     {
       pregunta: "Tengo una bolita en la muñeca, ¿es un tumor?",
       respuesta:
-        "No. El quiste sinovial es una bolsa de líquido sinovial — el mismo lubricante que tienen tus articulaciones por dentro — que se escapa y se acumula. Es benigno y, en general, no afecta la función de tu mano. El punto es vigilarlo: si empieza a crecer, la solución es quirúrgica, con una cirugía sencilla y ambulatoria que lo resuelve en definitiva. Y no, no se cura golpeándolo con un libro, como dice el mito.",
+        "No. El quiste sinovial es una bolsa de líquido sinovial — el mismo lubricante que tienen tus articulaciones por dentro — que se escapa y se acumula. Es benigno y, en general, no afecta la función de tu mano. El punto es vigilarlo: si empieza a crecer, la solución es quirúrgica, con una cirugía sencilla y ambulatoria. Y no, no se cura golpeándolo con un libro, como dice el mito.",
     },
     {
       pregunta: "¿Por qué se me traba un dedo?",
       respuesta:
-        "Es el dedo en gatillo: el tendón que dobla tu dedo se engrosa y ya no pasa suave por su polea, así que se atora y salta. Es más frecuente en diabéticos y en manos que trabajan con fuerza. Se puede intentar terapia física, pero si no hay mejoría, la liberación quirúrgica es la mejor alternativa: una cirugía rápida, ambulatoria, que abre la polea y devuelve el movimiento normal.",
+        "Es el dedo en gatillo: el tendón que dobla tu dedo se engrosa y ya no pasa suave por su polea, así que se atora y salta. Es más frecuente en diabéticos y en manos que trabajan con fuerza. Se puede intentar terapia física, pero si no hay mejoría, la liberación quirúrgica es la mejor alternativa: una cirugía rápida, ambulatoria, que abre la polea para que el tendón vuelva a deslizarse.",
     },
   ],
   testZone: "muneca",

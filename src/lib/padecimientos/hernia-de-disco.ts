@@ -31,12 +31,12 @@ export const herniaDeDisco: Padecimiento = {
     {
       titulo: "Tratamiento conservador",
       texto:
-        "Medicamento, fisioterapia dirigida y ajustes de actividad. La mayoría de las hernias mejoran así en 6 a 12 semanas — el disco puede incluso reabsorber parte del fragmento con el tiempo.",
+        "Medicamento, fisioterapia dirigida y ajustes de actividad. La mayoría de las hernias mejoran así — el disco puede incluso reabsorber parte del fragmento con el tiempo.",
     },
     {
       titulo: "Bloqueos e infiltraciones",
       texto:
-        "Si el dolor persiste, podemos calmar el nervio directamente con una infiltración guiada, sin operar. Alivia el dolor y da tiempo a que el cuerpo haga su parte.",
+        "Si el dolor persiste, podemos calmar el nervio directamente con una infiltración guiada, sin operar. Puede aliviar el dolor y dar tiempo a que el cuerpo haga su parte.",
     },
     {
       titulo: "Cirugía de mínima invasión",
@@ -45,7 +45,7 @@ export const herniaDeDisco: Padecimiento = {
     },
   ],
   citaDoctor:
-    "Primero agotamos lo conservador, porque muchas hernias mejoran así. Pero cuando la cirugía es lo que tu caso necesita, mi alta especialidad en mínima invasión te pone de pie el mismo día — y de vuelta a tu vida en semanas, no en meses.",
+    "Primero agotamos lo conservador, porque muchas hernias mejoran así. Pero cuando la cirugía es lo que tu caso necesita, me enfoco en procedimientos de mínima invasión, como la endoscopia, cuando es posible.",
   comoLoTrato: [
     "Mi primera tarea es confirmar que tu dolor de verdad viene de una hernia — no todo dolor que baja a la pierna lo es. Eso se resuelve con exploración física y, cuando el caso lo amerita, una resonancia.",
     "Si es hernia, empezamos por lo conservador: en mi consulta, operar es la excepción. Y cuando la cirugía sí es lo indicado, mi alta especialidad me permite ofrecerte técnicas de mínima invasión: incisiones milimétricas, buscando que vuelvas a tu vida lo antes posible.",

@@ -11,7 +11,7 @@ export const fracturaDeColumna: Padecimiento = {
   zonaChip: "Columna dorsal y lumbar",
   definicion: [
     "Una vértebra puede fracturarse de dos maneras muy distintas: por un golpe fuerte — un accidente, una caída de altura — o por compresión en un hueso debilitado por osteoporosis, donde a veces basta un esfuerzo trivial: cargar una bolsa, un tropiezo, hasta un estornudo.",
-    "Las fracturas por osteoporosis son la epidemia silenciosa de la columna: muchas se confunden con 'dolor de espalda normal' y se diagnostican tarde. Detectarlas a tiempo cambia todo — incluido el acceso a tratamientos de mínima invasión que pueden aliviar en horas o pocos días.",
+    "Las fracturas por osteoporosis son la epidemia silenciosa de la columna: muchas se confunden con 'dolor de espalda normal' y se diagnostican tarde. Detectarlas a tiempo cambia todo — incluido el acceso a tratamientos de mínima invasión.",
   ],
   sintomas: [
     "Dolor de espalda súbito e intenso, con o sin golpe aparente",
@@ -32,12 +32,12 @@ export const fracturaDeColumna: Padecimiento = {
     {
       titulo: "Tratamiento conservador",
       texto:
-        "Muchas fracturas por compresión son estables y sanan solas en 6 a 12 semanas: analgesia efectiva, corsé según el caso y movilización temprana vigilada — el reposo absoluto prolongado es enemigo, no aliado.",
+        "Muchas fracturas por compresión son estables y sanan solas: analgesia efectiva, corsé según el caso y movilización temprana vigilada — el reposo absoluto prolongado es enemigo, no aliado.",
     },
     {
       titulo: "Cifoplastia / vertebroplastia",
       texto:
-        "Cuando el dolor no cede o no te deja funcionar, el cemento óseo estabiliza la vértebra desde adentro, a través de una incisión mínima. El alivio del dolor suele sentirse en horas o pocos días.",
+        "Cuando el dolor no cede o no te deja funcionar, el cemento óseo estabiliza la vértebra desde adentro, a través de una incisión mínima.",
     },
     {
       titulo: "Cirugía con instrumentación",
@@ -55,12 +55,12 @@ export const fracturaDeColumna: Padecimiento = {
     {
       pregunta: "¿Una fractura de columna significa quedar en silla de ruedas?",
       respuesta:
-        "No. La gran mayoría de las fracturas vertebrales — sobre todo las de compresión por osteoporosis — son estables y no tocan la médula ni los nervios. Con el manejo correcto, la recuperación funcional es la regla, no la excepción.",
+        "No. La gran mayoría de las fracturas vertebrales — sobre todo las de compresión por osteoporosis — son estables y no tocan la médula ni los nervios.",
     },
     {
       pregunta: "¿Qué es eso del 'cemento' en la columna?",
       respuesta:
-        "La cifoplastia y la vertebroplastia rellenan la vértebra fracturada con un cemento médico que la estabiliza desde adentro. Se hace por una incisión mínima, suele ser ambulatoria, y el alivio del dolor típicamente llega en horas o pocos días. Es de los procedimientos más agradecidos de la columna.",
+        "La cifoplastia y la vertebroplastia rellenan la vértebra fracturada con un cemento médico que la estabiliza desde adentro. Se hace por una incisión mínima y suele ser ambulatoria.",
     },
     {
       pregunta: "¿Por qué me fracturé si no me pegué fuerte?",

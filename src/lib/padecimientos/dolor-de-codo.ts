@@ -20,7 +20,7 @@ export const dolorDeCodo: Padecimiento = {
       comoSeSiente:
         "Dolor por fuera del codo al agarrar, dar la mano, abrir una puerta o levantar la taza. Se corre hacia el antebrazo y aumenta con el uso. Muchos lo notan primero como pérdida de fuerza: se te caen las cosas.",
       comoSeTrata:
-        "Primero, cambiar el gesto que lo provoca y dejar reposar el tendón para bajar la inflamación. Pero el reposo no cura: para recuperar fuerza y función, el tendón necesita volver a cargar de forma progresiva y dosificada — ahí está la clave de la fisioterapia bien hecha, y la razón por la que 'descansé un mes y volvió' es la historia más repetida en consulta. Si el dolor no cede, una infiltración dirigida permite que la rehabilitación avance. En los pocos casos que no responden, la liberación quirúrgica del tendón enfermo es corta y de recuperación rápida.",
+        "Primero, cambiar el gesto que lo provoca y dejar reposar el tendón para bajar la inflamación. Pero el reposo no cura: para recuperar fuerza y función, el tendón necesita volver a cargar de forma progresiva y dosificada — ahí está la clave de la fisioterapia bien hecha, y la razón por la que 'descansé un mes y volvió' es la historia más repetida en consulta. Si el dolor no cede, una infiltración dirigida permite que la rehabilitación avance. En los pocos casos que no responden, la liberación quirúrgica del tendón enfermo es una opción.",
     },
     {
       nombre: 'Epicondilitis medial — el "codo de golfista"',
@@ -69,7 +69,7 @@ export const dolorDeCodo: Padecimiento = {
     {
       titulo: "Cirugía",
       texto:
-        "Reservada para los pocos casos que no responden tras un tratamiento completo: liberación del tendón enfermo en la epicondilitis, o extirpación de la bursa cuando se cronifica o se infecta. Son procedimientos cortos y de recuperación rápida.",
+        "Reservada para los pocos casos que no responden tras un tratamiento completo: liberación del tendón enfermo en la epicondilitis, o extirpación de la bursa cuando se cronifica o se infecta. Son procedimientos cortos.",
     },
   ],
   citaDoctor:

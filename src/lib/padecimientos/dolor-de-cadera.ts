@@ -41,7 +41,7 @@ export const dolorDeCadera: Padecimiento = {
     {
       titulo: "Cirugía y prótesis",
       texto:
-        "La prótesis de cadera es de las cirugías más exitosas de toda la medicina — transforma vidas cuando el desgaste es avanzado. Pero es el final del camino, no el atajo: se llega a ella cuando la articulación ya dio todo lo que podía dar.",
+        "La prótesis de cadera es una opción cuando el desgaste es avanzado. Pero es el final del camino, no el atajo: se llega a ella cuando la articulación ya dio todo lo que podía dar.",
     },
   ],
   citaDoctor:
@@ -59,7 +59,7 @@ export const dolorDeCadera: Padecimiento = {
     {
       pregunta: "¿La prótesis de cadera dura poco?",
       respuesta:
-        "Las prótesis actuales superan los 20-25 años en la mayoría de los estudios — muy lejos del mito de 'los 10 años'. En pacientes mayores suele ser la única cirugía de cadera de su vida; en jóvenes se planea sabiendo que podría requerir recambio, y aun así muchas veces vale cada día.",
+        "Las prótesis actuales superan los 20-25 años en la mayoría de los estudios — muy lejos del mito de 'los 10 años'. En pacientes mayores suele ser la única cirugía de cadera de su vida; en jóvenes se planea sabiendo que podría requerir recambio.",
     },
     {
       pregunta: "¿Puedo hacer ejercicio con desgaste de cadera?",

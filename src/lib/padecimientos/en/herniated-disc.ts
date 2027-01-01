@@ -31,12 +31,12 @@ export const herniatedDisc: Padecimiento = {
     {
       titulo: "Conservative (non-surgical) treatment",
       texto:
-        "Medication, targeted physical therapy, and activity adjustments. Most herniated discs improve this way within 6 to 12 weeks — your body can even reabsorb part of the fragment over time.",
+        "Medication, targeted physical therapy, and activity adjustments. Most herniated discs improve this way — your body can even reabsorb part of the fragment over time.",
     },
     {
       titulo: "Image-guided injections",
       texto:
-        "If the pain persists, we can calm the nerve directly with an image-guided injection, without surgery. It relieves the pain and buys time for your body to do its part.",
+        "If the pain persists, we can calm the nerve directly with an image-guided injection, without surgery. It can relieve the pain and buy time for your body to do its part.",
     },
     {
       titulo: "Minimally invasive surgery",
@@ -45,7 +45,7 @@ export const herniatedDisc: Padecimiento = {
     },
   ],
   citaDoctor:
-    "We exhaust every conservative option first, because many herniated discs get better that way. But when surgery is what your case needs, my fellowship training in minimally invasive surgery has you walking the same day — and back to your life in weeks, not months.",
+    "We exhaust every conservative option first, because many herniated discs get better that way. But when surgery is what your case needs, I focus on minimally invasive procedures, such as endoscopic surgery, whenever possible.",
   comoLoTrato: [
     "My first job is to confirm that your pain really comes from a herniated disc — not all pain that runs down the leg comes from one. We sort that out with a physical exam and, when your case calls for it, an MRI.",
     "If it is a herniated disc, we start with conservative treatment: in my practice, surgery is the exception. And when surgery is the right call, my fellowship training lets me offer minimally invasive techniques: incisions measured in millimeters, with the goal of getting you back to your life as soon as possible.",

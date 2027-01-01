@@ -31,7 +31,7 @@ export const sciatica: Padecimiento = {
     {
       titulo: "Conservative (non-surgical) treatment",
       texto:
-        "In most cases sciatica settles down within a few weeks with nerve pain medication, targeted physical therapy, and activity adjustments — and nothing more.",
+        "In most cases sciatica settles down with nerve pain medication, targeted physical therapy, and activity adjustments — and nothing more.",
     },
     {
       titulo: "Image-guided injections",
@@ -54,12 +54,12 @@ export const sciatica: Padecimiento = {
     {
       pregunta: "Does sciatica go away on its own?",
       respuesta:
-        "Often, yes — most cases settle in 4 to 6 weeks with proper management. But 'toughing it out' without a diagnosis is risky: if there's weakness or the pain persists, the nerve may be suffering damage that's hard to reverse later.",
+        "Often, yes — most cases settle with proper management. But 'toughing it out' without a diagnosis is risky: if there's weakness or the pain persists, the nerve may be suffering damage that's hard to reverse later.",
     },
     {
       pregunta: "Are spinal injections dangerous?",
       respuesta:
-        "Image-guided injections are controlled, low-risk procedures. When they're the right call for your case, they relieve pain without surgery. The key is choosing them for the right reasons — and always using image guidance.",
+        "Image-guided injections are controlled, low-risk procedures. When they're the right call for your case, they can relieve pain without surgery. The key is choosing them for the right reasons — and always using image guidance.",
     },
     {
       pregunta: "When does sciatica need surgery?",

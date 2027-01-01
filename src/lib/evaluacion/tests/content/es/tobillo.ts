@@ -207,12 +207,12 @@ export const tobilloContentEs: TestContent = {
 
   reportTexts: {
     leve: [
-      "Tu tobillo o pie te está avisando, pero tu marcha general se conserva. Es el mejor momento para identificar la causa — el pie sostiene todo lo demás, y los problemas detectados temprano se corrigen con medidas simples.",
+      "Tu tobillo o pie te está avisando, pero tu marcha general se conserva. Es el mejor momento para identificar la causa — el pie sostiene todo lo demás, y los problemas detectados temprano suelen corregirse con medidas simples.",
       "Una valoración con exploración física te dirá con certeza qué lo origina.",
     ],
     moderada: [
       "Tu puntaje indica que el tobillo o el pie ya limita tu marcha y tus actividades de forma importante. Este patrón aparece en secuelas de esguince, tendinitis y desgaste articular — distinguirlo requiere exploración física y, a veces, estudios de imagen.",
-      "Atenderlo a tiempo evita compensaciones que terminan doliendo en la rodilla, la cadera o la espalda. Una valoración te dará un diagnóstico con nombre y apellido, y un plan concreto.",
+      "Atenderlo a tiempo puede ayudar a evitar compensaciones que terminan doliendo en la rodilla, la cadera o la espalda. Una valoración te dará un diagnóstico con nombre y apellido, y un plan concreto.",
     ],
     severa: [
       "Tu puntaje refleja una limitación importante: cada paso está condicionado. Un pie que no apoya bien compromete todo lo que está arriba — un cuadro así necesita diagnóstico pronto.",

@@ -31,7 +31,7 @@ export const ciatica: Padecimiento = {
     {
       titulo: "Tratamiento conservador",
       texto:
-        "En la mayoría de los casos la ciática cede en semanas con medicamento para el nervio, fisioterapia dirigida y ajustes de actividad — sin necesidad de nada más.",
+        "En la mayoría de los casos la ciática cede con medicamento para el nervio, fisioterapia dirigida y ajustes de actividad — sin necesidad de nada más.",
     },
     {
       titulo: "Bloqueos e infiltraciones",
@@ -54,12 +54,12 @@ export const ciatica: Padecimiento = {
     {
       pregunta: "¿La ciática se quita sola?",
       respuesta:
-        "Muchas veces sí — la mayoría cede en 4 a 6 semanas con manejo adecuado. Pero 'aguantar' sin diagnóstico tiene riesgo: si hay debilidad o el dolor persiste, el nervio puede estar pagando un precio que después es difícil recuperar.",
+        "Muchas veces sí — la mayoría cede con manejo adecuado. Pero 'aguantar' sin diagnóstico tiene riesgo: si hay debilidad o el dolor persiste, el nervio puede estar pagando un precio que después es difícil recuperar.",
     },
     {
       pregunta: "¿Las inyecciones en la espalda son peligrosas?",
       respuesta:
-        "Los bloqueos guiados por imagen son procedimientos controlados y de baja invasión. Bien indicados, alivian el dolor sin cirugía. La clave está en la indicación correcta y la técnica guiada.",
+        "Los bloqueos guiados por imagen son procedimientos controlados y de baja invasión. Bien indicados, pueden aliviar el dolor sin cirugía. La clave está en la indicación correcta y la técnica guiada.",
     },
     {
       pregunta: "¿Cuándo la ciática es de operar?",

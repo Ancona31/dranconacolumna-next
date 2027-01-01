@@ -52,7 +52,7 @@ export const cuelloContentEs: TestContent = {
     },
     amarillo: {
       dolor:
-        "Tu dolor es de intensidad leve{ej}. Atenderlo ahora evita que escale.",
+        "Tu dolor es de intensidad leve{ej}. Atenderlo ahora puede ayudar a que no escale.",
       actividades:
         "Tus actividades empiezan a resentirse{ej}. Es una señal temprana.",
       bienestar: "Tu bienestar empieza a pagar el precio{ej}.",
@@ -164,7 +164,7 @@ export const cuelloContentEs: TestContent = {
     ],
     moderada: [
       "Tu resultado indica que el problema de cuello ya está pesando sobre tu día a día. Este patrón puede venir de origen muscular, articular o de un nervio comprimido — distinguirlo requiere exploración física dirigida y, en algunos casos, estudios de imagen.",
-      "Identificar la causa a tiempo evita que se vuelva crónico. Una valoración te dará un diagnóstico con nombre y apellido, y un plan concreto.",
+      "Identificar la causa a tiempo puede ayudar a evitar que se vuelva crónico. Una valoración te dará un diagnóstico con nombre y apellido, y un plan concreto.",
     ],
     severa: [
       "Tu resultado refleja un impacto importante: el problema de cuello está condicionando tu dolor, tus actividades y tu bienestar. Un cuadro así necesita diagnóstico preciso pronto.",
